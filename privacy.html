@@ -3,7 +3,7 @@
 <title>Kebijakan privasi Walvio / Privacy policy</title>
 <meta name="description" content="Data apa yang dipakai Walvio dan di mana disimpannya."><meta name="theme-color" content="#000000"><meta name="color-scheme" content="dark">
 <meta property="og:title" content="Kebijakan privasi Walvio / Privacy policy"><meta property="og:description" content="Data apa yang dipakai Walvio dan di mana disimpannya."><meta property="og:image" content="https://walvio.github.io/icon.png">
-<link rel="icon" href="icon.png"><link rel="preload" href="fonts/display-600.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="home.css?v=5">
+<link rel="icon" href="icon.png"><link rel="preload" href="fonts/display-600.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="home.css?v=8">
 <script>(function(){var r=document.documentElement,q=(location.search.match(/[?&]lang=(id|en)/)||[])[1]||(location.hash==="#en"?"en":""),s="";try{s=localStorage.getItem("lang")||""}catch(e){}r.lang=q||(/^(id|en)$/.test(s)?s:/^(id|in|ms|jv|su)\b/i.test(navigator.language||"")?"id":"en");r.classList.add("js")})()</script></head>
 <body>
 <header class="bar"><div class="wrap"><a class="name" href="./"><img src="icon.png" alt="" width="34" height="34">Walvio</a>
@@ -73,5 +73,16 @@
 </div>
 </main>
 <footer><div class="wrap"><a href="mailto:walvio.app@gmail.com">walvio.app@gmail.com</a><a href="./">Walvio</a></div></footer>
-<script>document.querySelectorAll("[data-lang]").forEach(function(b){function mark(){document.querySelectorAll("[data-lang]").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.lang===document.documentElement.lang)})}mark();b.addEventListener("click",function(){document.documentElement.lang=b.dataset.lang;try{localStorage.setItem("lang",b.dataset.lang)}catch(e){}mark();dispatchEvent(new Event("lang"))})});</script>
+<script>(function(){
+ var r=document.documentElement,busy=false,still=matchMedia("(prefers-reduced-motion:reduce)").matches,text=document.querySelector("main.text"),picks=[].slice.call(document.querySelectorAll("[data-lang]"));
+ function mark(l){picks.forEach(function(x){x.setAttribute("aria-pressed",x.dataset.lang===l)});r.dataset.pick=l}
+ // The long policy text has a different length per language, so the part being read is put back in place.
+ function swap(l){var o=text.querySelector('div[lang="'+r.lang+'"]').getBoundingClientRect(),line=innerHeight*.3,f=(line-o.top)/o.height,top=scrollY<8;r.lang=l;if(top)return;var n=text.querySelector('div[lang="'+l+'"]').getBoundingClientRect();scrollTo({top:scrollY+n.top+f*n.height-line,behavior:"instant"})}
+ mark(r.lang);
+ picks.forEach(function(b){b.addEventListener("click",function(){var l=b.dataset.lang;if(busy||l===r.lang)return;try{localStorage.setItem("lang",l)}catch(e){}mark(l);
+  if(!text){r.lang=l;return}
+  if(still){swap(l);return}
+  busy=true;text.style.transition="opacity .18s";text.style.opacity=0;setTimeout(function(){swap(l);text.style.opacity=1;busy=false},190)})});
+ requestAnimationFrame(function(){requestAnimationFrame(function(){r.classList.add("ready")})});
+})();</script>
 </body></html>
