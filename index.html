@@ -1,92 +1,134 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Walvio</title>
-<meta name="description" content="Walvio, aplikasi Android untuk mencatat uang masuk dan keluar serta menyiapkan tagihan sebelum jatuh tempo.">
-<meta name="theme-color" content="#a9d3f5"><meta property="og:title" content="Walvio"><meta property="og:description" content="Uangmu tercatat, tagihanmu siap. Aplikasi Android untuk uang dan tagihan."><meta property="og:image" content="https://walvio.github.io/icon.png">
-<link rel="icon" href="icon.png"><link rel="preload" href="fonts/fira-SemiBold.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="home.css"></head>
+<meta name="description" content="Aplikasi Android untuk mencatat uang masuk dan keluar serta menyiapkan tagihan sebelum jatuh tempo."><meta name="theme-color" content="#000000"><meta name="color-scheme" content="dark">
+<meta property="og:title" content="Walvio"><meta property="og:description" content="Aplikasi Android untuk mencatat uang masuk dan keluar serta menyiapkan tagihan sebelum jatuh tempo."><meta property="og:image" content="https://walvio.github.io/icon.png">
+<link rel="icon" href="icon.png"><link rel="preload" href="fonts/display-600.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="home.css?v=5">
+<script>(function(){var r=document.documentElement,q=(location.search.match(/[?&]lang=(id|en)/)||[])[1]||(location.hash==="#en"?"en":""),s="";try{s=localStorage.getItem("lang")||""}catch(e){}r.lang=q||(/^(id|en)$/.test(s)?s:/^(id|in|ms|jv|su)\b/i.test(navigator.language||"")?"id":"en");r.classList.add("js")})()</script></head>
 <body>
-<header class="hero"><div class="wrap">
- <div class="bar"><img src="icon.png" alt="" width="44" height="44">Walvio<a href="#pasang">Cara pasang</a></div>
- <div class="stage">
-  <div>
-   <h1>Uangmu tercatat, tagihanmu siap.</h1>
-   <p class="lead">Catat uang masuk dan keluar, simpan jadwal tagihan, dan lihat berapa yang perlu disisihkan hari ini supaya semuanya terbayar tepat waktu.</p>
-   <a class="get" data-apk aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg><span data-word>Segera tersedia</span></a>
-   <p class="fact"><span data-fact>Versi pertama dengan nama Walvio sedang disiapkan</span>. Butuh Android 8 atau lebih baru.</p>
-  </div>
-  <div class="show"><div class="phone"><div class="screen" id="demo">
-   <p class="tag">Contoh. Coba tekan Bayar.</p>
-   <div class="card"><p class="small">Total saldo</p><p class="big" id="saldo">Rp4.850.000</p></div>
-   <div class="card need"><p class="small">Kebutuhan hari ini</p><p class="big" id="need" aria-live="polite">Rp147.500</p><p class="small" id="why">supaya 3 tagihan aman</p></div>
-   <div class="card bills">
-    <div class="bill" data-n="Listrik" data-a="240000" data-d="2"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a63a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg><span><b>Listrik</b><i class="small" style="font-style:normal">Rp240.000, besok</i></span><button class="pay" type="button" aria-label="Bayar Listrik">Bayar</button></div>
-    <div class="bill" data-n="Internet" data-a="350000" data-d="4"><svg viewBox="0 0 24 24" fill="none" stroke="#9a8cf8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 9.5a13 13 0 0 1 18 0M6.3 13a8.4 8.4 0 0 1 11.4 0M9.5 16.4a3.8 3.8 0 0 1 5 0M12 19.6v.1"/></svg><span><b>Internet</b><i class="small" style="font-style:normal">Rp350.000, 3 hari</i></span><button class="pay" type="button" aria-label="Bayar Internet">Bayar</button></div>
-    <div class="bill" data-n="Air" data-a="95000" data-d="9"><svg viewBox="0 0 24 24" fill="none" stroke="#6bb6ef" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5s6.2 6.6 6.2 11a6.2 6.2 0 0 1-12.4 0c0-4.400 6.200-11 6.200-11z"/></svg><span><b>Air</b><i class="small" style="font-style:normal">Rp95.000, 8 hari</i></span><button class="pay" type="button" aria-label="Bayar Air">Bayar</button></div>
-   </div>
-   <button class="again" type="button" id="again" hidden>Ulangi contoh</button>
-   <div class="nav" aria-hidden="true"><i class="on"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5.500v-5h-5v5H4z"/></svg>Beranda</i><i><svg viewBox="0 0 24 24"><path d="M4 7.500h16v12H4zM4 7.500l11-3v3M15.500 13.500h4.500"/></svg>Dompet</i><i><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 8 8h-8z"/></svg>Anggaran</i><i><svg viewBox="0 0 24 24"><path d="m4 17 5-6 4 3.500L20 7"/></svg>Wawasan</i></div>
-  </div></div></div>
- </div>
-</div></header>
+<header class="bar"><div class="wrap"><a class="name" href="./"><img src="icon.png" alt="" width="34" height="34">Walvio</a>
+ <div class="pick" role="group" aria-label="Bahasa / Language"><button type="button" data-lang="id" aria-label="Bahasa Indonesia">ID</button><button type="button" data-lang="en" aria-label="English">EN</button></div><a class="chip" href="#pasang"><span lang="id">Cara pasang</span><span lang="en">Install</span></a></div></header>
 <main>
-<section class="promise"><div class="wrap"><div>
- <h2>Jatuh tempo tidak pernah memotong saldo sendiri.</h2>
- <p>Tagihan yang lewat tanggalnya tetap menunggu kamu. Saldo baru berkurang setelah kamu menekan bayar, dan kalau dompetmu lebih dari satu, kamu yang memilih bayarnya dari mana.</p>
-</div><div></div></div></section>
+<section class="hero"><div class="wrap">
+ <h1><span lang="id">Uangmu tercatat, tagihanmu siap.</span><span lang="en">Your money noted, your bills covered.</span></h1>
+ <p class="lead"><span lang="id">Catat uang masuk dan keluar, lalu lihat berapa yang perlu disisihkan hari ini supaya semua tagihan terbayar.</span><span lang="en">Record what comes in and goes out, and see how much to set aside today so every bill gets paid.</span></p>
+ <a class="get " data-apk aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/></svg><span data-word><span lang="id">Segera tersedia</span><span lang="en">Coming soon</span></span></a>
+ <p class="fact"><span data-fact><span lang="id">Versi pertama sedang disiapkan</span><span lang="en">The first version is on its way</span></span>. <span lang="id">Butuh Android 8 atau lebih baru.</span><span lang="en">Needs Android 8 or newer.</span></p>
+</div></section>
+
+<section class="story" id="story"><div class="stage">
+ <div class="caps">
+  <div class="cap"><h2><span lang="id">Semua yang masuk dan keluar.</span><span lang="en">Everything in and out.</span></h2><p><span lang="id">Tulis nominalnya, pilih kategorinya. Saldo langsung ikut.</span><span lang="en">Enter an amount, pick a category. The balance follows.</span></p></div>
+  <div class="cap"><h2><span lang="id">Tahu kebutuhan hari ini.</span><span lang="en">Know what today needs.</span></h2><p><span lang="id">Walvio membagi tagihan menurut jatuh temponya jadi satu angka per hari.</span><span lang="en">Walvio spreads your bills by due date into one number per day.</span></p></div>
+  <div class="cap"><h2><span lang="id">Kamu yang menekan bayar.</span><span lang="en">You press pay.</span></h2><p><span lang="id">Coba di layar ini. Saldo hanya berkurang setelah kamu menekannya.</span><span lang="en">Try it on this screen. The balance only drops after you tap.</span></p></div>
+ </div>
+ <div class="hold"><div class="phone" id="phone"><div class="screen">
+  <div class="scene" data-scene="0" aria-hidden="true">
+   <div class="card"><p class="small"><span lang="id">Total saldo</span><span lang="en">Total balance</span></p><p class="big" id="grow">Rp4.850.000</p></div>
+   <div class="card list"><div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="#5fd39c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v13M6.500 12.500 12 18l5.500-5.500"/></svg><b><span lang="id">Gaji</span><span lang="en">Salary</span></b><em class="in">+Rp5.000.000</em></div><div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="#e88aa6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.200 11.500H6.200zM9 10V7a3 3 0 0 1 6 0v3"/></svg><b><span lang="id">Belanja</span><span lang="en">Groceries</span></b><em class="">−Rp90.000</em></div><div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a63a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V6a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v14M4 20h11M7.500 8h4M14 12h2a1.500 1.500 0 0 1 1.500 1.500V16a1.500 1.500 0 0 0 3 0V9l-3-3"/></svg><b><span lang="id">Bensin</span><span lang="en">Fuel</span></b><em class="">−Rp38.000</em></div><div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="#c79a72" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 10.500h1.500a2.200 2.200 0 0 1 0 4.500H16M8.500 3.500v2M12.500 3.500v2"/></svg><b><span lang="id">Kopi</span><span lang="en">Coffee</span></b><em class="">−Rp22.000</em></div></div>
+  </div>
+  <div class="scene" data-scene="1" aria-hidden="true">
+   <div class="card"><p class="small"><span lang="id">Kebutuhan hari ini</span><span lang="en">Needed today</span></p><p class="big blue" id="today">Rp147.500</p><p class="small"><span lang="id">supaya 3 tagihan aman</span><span lang="en">keeps 3 bills covered</span></p></div>
+   <div class="card list"><div class="due"><div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a63a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg><b><span lang="id">Listrik</span><span lang="en">Electricity</span></b><em>Rp240.000</em></div><div class="track"><i style="--w:0.69"></i></div><p class="small"><span lang="id">besok</span><span lang="en">tomorrow</span></p></div><div class="due"><div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="#9a8cf8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.500a13 13 0 0 1 18 0M6.300 13a8.400 8.400 0 0 1 11.400 0M9.500 16.400a3.800 3.800 0 0 1 5 0M12 19.600v.1"/></svg><b><span lang="id">Internet</span><span lang="en">Internet</span></b><em>Rp350.000</em></div><div class="track"><i style="--w:1"></i></div><p class="small"><span lang="id">3 hari lagi</span><span lang="en">in 3 days</span></p></div><div class="due"><div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="#6bb6ef" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.500s6.200 6.600 6.200 11a6.200 6.200 0 0 1-12.400 0c0-4.400 6.200-11 6.200-11z"/></svg><b><span lang="id">Air</span><span lang="en">Water</span></b><em>Rp95.000</em></div><div class="track"><i style="--w:0.27"></i></div><p class="small"><span lang="id">8 hari lagi</span><span lang="en">in 8 days</span></p></div></div>
+  </div>
+  <div class="scene" data-scene="2" id="demo">
+   <div class="card"><p class="small"><span lang="id">Total saldo</span><span lang="en">Total balance</span></p><p class="big" id="saldo">Rp4.850.000</p></div>
+   <div class="card"><p class="small"><span lang="id">Kebutuhan hari ini</span><span lang="en">Needed today</span></p><p class="big blue" id="need" aria-live="polite">Rp147.500</p></div>
+   <div class="card list"><div class="bill row" data-a="240000" data-d="2"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a63a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg><b><span lang="id">Listrik</span><span lang="en">Electricity</span><span class="small" data-when>Rp240.000, <span lang="id">besok</span><span lang="en">1 day</span></span></b><button class="pay" type="button"><span lang="id">Bayar</span><span lang="en">Pay</span></button></div><div class="bill row" data-a="350000" data-d="4"><svg viewBox="0 0 24 24" fill="none" stroke="#9a8cf8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.500a13 13 0 0 1 18 0M6.300 13a8.400 8.400 0 0 1 11.400 0M9.500 16.400a3.800 3.800 0 0 1 5 0M12 19.600v.1"/></svg><b><span lang="id">Internet</span><span lang="en">Internet</span><span class="small" data-when>Rp350.000, <span lang="id">3 hari</span><span lang="en">3 days</span></span></b><button class="pay" type="button"><span lang="id">Bayar</span><span lang="en">Pay</span></button></div><div class="bill row" data-a="95000" data-d="9"><svg viewBox="0 0 24 24" fill="none" stroke="#6bb6ef" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.500s6.200 6.600 6.200 11a6.200 6.200 0 0 1-12.400 0c0-4.400 6.200-11 6.200-11z"/></svg><b><span lang="id">Air</span><span lang="en">Water</span><span class="small" data-when>Rp95.000, <span lang="id">8 hari</span><span lang="en">8 days</span></span></b><button class="pay" type="button"><span lang="id">Bayar</span><span lang="en">Pay</span></button></div></div>
+   <button class="again" type="button" id="again" hidden><span lang="id">Ulangi contoh</span><span lang="en">Start over</span></button>
+  </div>
+  <div class="tabs" aria-hidden="true"><i class="on"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5.500v-5h-5v5H4z"/></svg><span lang="id">Beranda</span><span lang="en">Home</span></i><i class=""><svg viewBox="0 0 24 24"><path d="M4 7.500h16v12H4zM4 7.500l11-3v3M15.500 13.500h4.500"/></svg><span lang="id">Dompet</span><span lang="en">Wallets</span></i><i class=""><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 8 8h-8z"/></svg><span lang="id">Anggaran</span><span lang="en">Budget</span></i><i class=""><svg viewBox="0 0 24 24"><path d="m4 17 5-6 4 3.500L20 7"/></svg><span lang="id">Wawasan</span><span lang="en">Insights</span></i></div>
+ </div></div></div>
+</div></section>
+
+<section class="say"><div class="wrap">
+ <p class="words" lang="id">Jatuh tempo tidak pernah memotong saldo sendiri. Tagihan menunggu sampai kamu yang membayar, dari dompet yang kamu pilih.</p>
+ <p class="words" lang="en">A due date never takes money on its own. A bill waits until you pay it, from the wallet you choose.</p>
+</div></section>
 
 <section class="block"><div class="wrap">
- <h2>Mulai gratis, tambah kalau perlu.</h2>
- <p class="lede">Fitur Premium terlihat dengan gembok di aplikasi, dan bisa diminta dari sana.</p>
+ <h2 class="rise"><span lang="id">Mulai gratis.<br>Tambah kalau perlu.</span><span lang="en">Start free.<br>Add more if you need it.</span></h2>
  <div class="plans">
-  <div class="plan free"><h3>Gratis</h3><ul>
-   <li>Satu dompet</li><li>Catatan pemasukan dan pengeluaran</li><li>Kategori, riwayat, dan pencarian</li><li>Anggaran bulanan</li><li>Tiga tagihan</li><li>Ekspor dan pulihkan cadangan</li><li>Kunci aplikasi dan sembunyikan saldo</li></ul></div>
-  <div class="plan more"><h3>Premium</h3><ul>
-   <li>Dompet tanpa batas dan transfer</li><li>Kebutuhan per hari menurut jatuh tempo</li><li>Tagihan tanpa batas, langganan, dan cicilan</li><li>Target tabungan</li><li>Scan struk, nominal dan toko terisi sendiri</li><li>Backup otomatis ke Google Drive milikmu</li><li>Wawasan lengkap, Food Atlas, dan alat lainnya</li></ul>
-   <p>Kalau masa Premium habis, semua catatanmu tetap ada.</p></div>
+  <div class="plan rise"><h3><span lang="id">Gratis</span><span lang="en">Free</span></h3><ul><li><span lang="id">Satu dompet</span><span lang="en">One wallet</span></li><li><span lang="id">Pemasukan dan pengeluaran</span><span lang="en">Income and spending</span></li><li><span lang="id">Kategori, riwayat, pencarian</span><span lang="en">Categories, history, search</span></li><li><span lang="id">Anggaran bulanan</span><span lang="en">Monthly budget</span></li><li><span lang="id">Tiga tagihan</span><span lang="en">Three bills</span></li><li><span lang="id">Ekspor dan pulihkan cadangan</span><span lang="en">Export and restore backups</span></li><li><span lang="id">Kunci aplikasi, sembunyikan saldo</span><span lang="en">App lock, hidden balances</span></li></ul></div>
+  <div class="plan more rise"><h3>Premium</h3><ul><li><span lang="id">Dompet tanpa batas dan transfer</span><span lang="en">Unlimited wallets and transfers</span></li><li><span lang="id">Kebutuhan per hari</span><span lang="en">Needed per day</span></li><li><span lang="id">Tagihan, langganan, dan cicilan tanpa batas</span><span lang="en">Unlimited bills, subscriptions, installments</span></li><li><span lang="id">Target tabungan</span><span lang="en">Saving goals</span></li><li><span lang="id">Scan struk</span><span lang="en">Receipt scan</span></li><li><span lang="id">Backup otomatis ke Google Drive milikmu</span><span lang="en">Automatic backup to your own Google Drive</span></li><li><span lang="id">Wawasan lengkap, Food Atlas, dan alat lainnya</span><span lang="en">Full insights, Food Atlas and more tools</span></li></ul>
+   <p><span lang="id">Kalau masa Premium habis, semua catatanmu tetap ada.</span><span lang="en">When Premium ends, all your records stay.</span></p></div>
+ </div>
+</div></section>
+
+<section class="block"><div class="wrap own">
+ <h2 class="rise"><span lang="id">Catatanmu ada di HP kamu.</span><span lang="en">Your records stay on your phone.</span></h2>
+ <div class="rise">
+  <p><span lang="id">Walvio tidak punya server yang menerima catatan keuanganmu. Kalau kamu masuk dengan Google, aplikasi hanya membaca nama dan email.</span><span lang="en">Walvio runs no server that receives your financial records. If you sign in with Google, the app only reads your name and email.</span></p>
+  <p><span lang="id">Backup ke Google Drive itu pilihan. Salinannya masuk ke folder Walvio di Drive milikmu, supaya bisa dipulihkan saat ganti HP. Aplikasi hanya bisa membuka file yang dibuatnya sendiri.</span><span lang="en">Backup to Google Drive is optional. Copies go to a Walvio folder in your own Drive so you can restore them on another phone. The app can only open files it created itself.</span></p>
+  <a class="chip" href="privacy.html"><span lang="id">Kebijakan privasi</span><span lang="en">Privacy policy</span></a>
  </div>
 </div></section>
 
 <section class="block" id="pasang"><div class="wrap">
- <h2>Cara pasang</h2>
- <ol class="steps">
-  <li><div><h3>Unduh lewat HP Android</h3><p>Ukurannya cukup besar, jadi sebaiknya pakai Wi-Fi.</p></div></li>
-  <li><div><h3>Buka file yang terunduh</h3><p>Tekan pemberitahuan unduhan, atau cari Walvio di folder Download.</p></div></li>
-  <li><div><h3>Izinkan pemasangan</h3><p>Android menanyakan ini karena Walvio belum ada di Play Store. Izinnya bisa dimatikan lagi setelah selesai.</p></div></li>
-  <li><div><h3>Buka dan mulai mencatat</h3><p>Masuk dengan Google atau lewati dulu. Versi berikutnya ditawarkan langsung di dalam aplikasi.</p></div></li>
- </ol>
- <div class="under"><a class="get" data-apk aria-disabled="true"><span data-word>Segera tersedia</span></a><p class="fact"><span data-fact></span></p></div>
+ <h2 class="rise"><span lang="id">Cara pasang.</span><span lang="en">How to install.</span></h2>
+ <ol class="steps"><li class="rise"><h3><span lang="id">Unduh lewat HP Android</span><span lang="en">Download on an Android phone</span></h3><p><span lang="id">Ukurannya cukup besar, jadi sebaiknya pakai Wi-Fi.</span><span lang="en">The file is fairly large, so Wi-Fi is best.</span></p></li><li class="rise"><h3><span lang="id">Buka file yang terunduh</span><span lang="en">Open the downloaded file</span></h3><p><span lang="id">Tekan pemberitahuan unduhan, atau cari Walvio di folder Download.</span><span lang="en">Tap the download notification, or find Walvio in your Downloads folder.</span></p></li><li class="rise"><h3><span lang="id">Izinkan pemasangan</span><span lang="en">Allow the installation</span></h3><p><span lang="id">Android menanyakan ini karena Walvio belum ada di Play Store. Izinnya bisa dimatikan lagi setelah selesai.</span><span lang="en">Android asks because Walvio is not on the Play Store yet. You can turn the permission off again afterwards.</span></p></li><li class="rise"><h3><span lang="id">Buka dan mulai mencatat</span><span lang="en">Open it and start</span></h3><p><span lang="id">Masuk dengan Google atau lewati dulu. Versi berikutnya ditawarkan langsung di dalam aplikasi.</span><span lang="en">Sign in with Google or skip it. New versions are offered inside the app.</span></p></li></ol>
 </div></section>
 
-<section class="block"><div class="wrap data">
- <h2>Catatanmu ada di HP kamu.</h2>
- <div>
-  <p>Walvio tidak punya server yang menerima catatan keuanganmu. Kalau kamu masuk dengan Google, aplikasi hanya membaca nama dan email.</p>
-  <p>Backup ke Google Drive itu pilihan. Kalau kamu menghubungkannya, Walvio menyimpan salinan catatanmu ke folder Walvio di Drive milikmu, supaya bisa dipulihkan saat ganti HP. Aplikasi hanya bisa membuka file yang dibuatnya sendiri.</p>
-  <p><a href="privacy.html">Baca kebijakan privasi</a></p>
- </div>
+<section class="last"><div class="wrap">
+ <img id="mark" src="icon.png" alt="" width="132" height="132">
+ <h2>Walvio.</h2>
+ <a class="get " data-apk aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/></svg><span data-word><span lang="id">Segera tersedia</span><span lang="en">Coming soon</span></span></a>
+ <p class="fact"><span data-fact></span></p>
 </div></section>
 </main>
-<footer><div class="wrap">
- <p class="en" lang="en">Walvio is an Android app for recording income, spending and transfers, and for planning bills. If you connect a Google account, the app saves a backup of your records to a Walvio folder in your own Google Drive so you can restore them on another phone. It can only open files it created itself.</p>
- <p><a href="privacy.html">Kebijakan privasi / Privacy policy</a></p>
- <p><a href="mailto:walvio.app@gmail.com">walvio.app@gmail.com</a></p>
-</div></footer>
+<footer><div class="wrap"><a href="mailto:walvio.app@gmail.com">walvio.app@gmail.com</a><a href="privacy.html"><span lang="id">Kebijakan privasi</span><span lang="en">Privacy policy</span></a></div></footer>
 <script>
+document.querySelectorAll("[data-lang]").forEach(function(b){function mark(){document.querySelectorAll("[data-lang]").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.lang===document.documentElement.lang)})}mark();b.addEventListener("click",function(){document.documentElement.lang=b.dataset.lang;try{localStorage.setItem("lang",b.dataset.lang)}catch(e){}mark();dispatchEvent(new Event("lang"))})});
 (function(){
- var demo=document.getElementById("demo"),saldo=document.getElementById("saldo"),need=document.getElementById("need"),why=document.getElementById("why"),again=document.getElementById("again");
- var rp=function(n){return "Rp"+Math.round(n).toLocaleString("id-ID")},start=4850000,balance=start,rows=[].slice.call(demo.querySelectorAll(".bill")),first=rows.map(function(r){return r.innerHTML}),timer=0;
- var check='<span class="done" style="flex:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span>';
- function count(from,to){cancelAnimationFrame(timer);if(matchMedia("(prefers-reduced-motion:reduce)").matches){saldo.textContent=rp(to);return}var t0=performance.now();(function step(t){var p=Math.min(1,Math.max(0,(t-t0)/450)),e=1-Math.pow(1-p,3);saldo.textContent=rp(from+(to-from)*e);if(p<1)timer=requestAnimationFrame(step)})(t0)}
- function plan(){var open=rows.filter(function(r){return !r.paid}),sum=0,most=0;open.forEach(function(r){sum+=+r.dataset.a;most=Math.max(most,sum/r.dataset.d)});need.textContent=rp(Math.ceil(most/500)*500);why.textContent=open.length?"supaya "+open.length+" tagihan aman":"Semua tagihan sudah dibayar";again.hidden=open.length===rows.length}
- demo.addEventListener("click",function(e){var b=e.target.closest(".pay");if(!b)return;var r=b.closest(".bill");r.paid=true;var a=+r.dataset.a;b.outerHTML=check;r.querySelector(".small").textContent=rp(a)+", lunas";count(balance,balance-a);balance-=a;plan();var next=demo.querySelector(".pay");(next||again).focus({preventScroll:true})});
+ var root=document.documentElement,$=function(i){return document.getElementById(i)},all=function(s,p){return [].slice.call((p||document).querySelectorAll(s))};
+ var rp=function(n){return "Rp"+Math.round(n).toLocaleString("id-ID")},clamp=function(x){return x<0?0:x>1?1:x},part=function(x,a,b){return clamp((x-a)/(b-a))},soft=function(x){return x*x*(3-2*x)};
+ var L=function(id,en){return '<span lang="id">'+id+'</span><span lang="en">'+en+'</span>'};
+
+ // The example: paying a bill lowers the balance and what is needed today.
+ var demo=$("demo"),saldo=$("saldo"),need=$("need"),again=$("again"),start=4850000,balance=start,rows=all(".bill",demo),first=rows.map(function(r){return r.innerHTML}),timer=0;
+ var check='<span class="done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>';
+ function count(from,to){cancelAnimationFrame(timer);if(matchMedia("(prefers-reduced-motion:reduce)").matches){saldo.textContent=rp(to);return}var t0=performance.now();(function step(t){var p=clamp((t-t0)/450),e=1-Math.pow(1-p,3);saldo.textContent=rp(from+(to-from)*e);if(p<1)timer=requestAnimationFrame(step)})(t0)}
+ function plan(){var open=rows.filter(function(r){return !r.paid}),sum=0,most=0;open.forEach(function(r){sum+=+r.dataset.a;most=Math.max(most,sum/r.dataset.d)});need.textContent=rp(Math.ceil(most/500)*500);again.hidden=open.length===rows.length}
+ demo.addEventListener("click",function(e){var b=e.target.closest(".pay");if(!b)return;var r=b.closest(".bill"),a=+r.dataset.a;r.paid=true;b.outerHTML=check;r.querySelector("[data-when]").innerHTML=rp(a)+", "+L("lunas","paid");count(balance,balance-a);balance-=a;plan();(demo.querySelector(".pay")||again).focus({preventScroll:true})});
  again.addEventListener("click",function(){rows.forEach(function(r,i){r.paid=false;r.innerHTML=first[i]});count(balance,start);balance=start;plan();demo.querySelector(".pay").focus({preventScroll:true})});
+
  // Always offer the newest version.
  fetch("https://api.github.com/repos/walvio/app/releases/latest").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(v){
   var a=(v.assets||[]).filter(function(x){return /^Walvio-\d+\.apk$/.test(x.name)})[0];
   if(!a||!/^v\d+(\.\d+){2}$/.test(v.tag_name))return;
-  var link="https://github.com/walvio/app/releases/download/"+v.tag_name+"/"+a.name,fact="Versi "+v.tag_name.slice(1)+", "+Math.round(a.size/1e6)+" MB";
-  document.querySelectorAll("[data-apk]").forEach(function(x){x.href=link;x.removeAttribute("aria-disabled")});document.querySelectorAll("[data-word]").forEach(function(x){x.textContent="Download untuk Android"});document.querySelectorAll("[data-fact]").forEach(function(x){x.textContent=fact})
+  var link="https://github.com/walvio/app/releases/download/"+v.tag_name+"/"+a.name,n=v.tag_name.slice(1)+", "+Math.round(a.size/1e6)+" MB";
+  all("[data-apk]").forEach(function(x){x.href=link;x.removeAttribute("aria-disabled")});all("[data-word]").forEach(function(x){x.innerHTML=L("Download untuk Android","Download for Android")});all("[data-fact]").forEach(function(x){x.innerHTML=L("Versi "+n,"Version "+n)})
  }).catch(function(){});
+
+ // Movement follows the finger: everything below is a function of the scroll position.
+ if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+ root.classList.add("move");
+ var story=$("story"),stage=story.querySelector(".stage"),phone=$("phone"),caps=all(".cap"),scenes=all(".scene"),grow=$("grow"),today=$("today"),list=all('[data-scene="0"] .row'),bars=all(".track i"),rises=all(".rise"),mark=$("mark"),texts=all(".words");
+ texts.forEach(function(p){p.setAttribute("aria-label",p.textContent);p.innerHTML=p.textContent.split(" ").map(function(w){return '<span aria-hidden="true">'+w+"</span>"}).join(" ")});
+ var vh=0,wide=false,top0=0,run=1,now=-1,goal=0,busy=false,amounts=[5e6,-9e4,-38e3,-22e3];
+ function measure(){vh=stage.offsetHeight;wide=innerWidth>=900;top0=story.getBoundingClientRect().top+scrollY;run=story.offsetHeight-vh}
+ function put(e,t,o){e.style.transform=t;if(o!==undefined)e.style.opacity=o}
+ function text(e,s){if(e.textContent!==s)e.textContent=s}
+ function draw(y){
+  var lift=soft(clamp((y-(top0-vh*.8))/(vh*.8))),q=clamp((y-top0)/run);
+  put(phone,(wide?"translateX("+(lift*21)+"vw) ":"")+"perspective(1300px) rotateX("+((1-lift)*46)+"deg) scale("+(.9+.1*lift)+")");
+  var a=[part(q,.0,.05)*(1-part(q,.29,.34)),part(q,.34,.39)*(1-part(q,.63,.68)),part(q,.68,.73)];
+  caps.forEach(function(c,i){var on=y<top0-vh*.12?0:a[i],out=i<2&&q>(i?.6:.27);put(c,"translateY("+((1-on)*(out?-22:22))+"px)",on);c.style.visibility=on<.01?"hidden":"visible"});
+  var page=soft(part(q,.30,.38))+soft(part(q,.64,.72));
+  scenes.forEach(function(c,i){var x=i-page;put(c,"translateX("+(x*100)+"%)");c.style.visibility=Math.abs(x)>.99?"hidden":"visible"});
+  var sum=amounts[0];list.forEach(function(r,i){if(!i)return;var k=part((y-top0*.12)/(top0*1.05),(i-1)*.27,(i-1)*.27+.36);sum+=amounts[i]*k;put(r,"translateY("+((1-k)*14)+"px)",k)});text(grow,rp(Math.round(sum/1000)*1000));
+  var n=soft(part(q,.37,.53));text(today,rp(Math.round(147500*n/500)*500));bars.forEach(function(b,i){b.style.transform="scaleX("+(b.style.getPropertyValue("--w")*soft(part(q,.37+i*.03,.52+i*.03)))+")"});
+  rises.forEach(function(e){var k=soft(clamp((innerHeight-e.getBoundingClientRect().top+shift(e))/(innerHeight*.34)));e._k=k;put(e,"translateY("+((1-k)*44)+"px) scale("+(.95+.05*k)+")",k)});
+  texts.forEach(function(p){var b=p.getBoundingClientRect();if(!b.height)return;var k=clamp((innerHeight*.82-b.top)/(b.height+innerHeight*.28)),w=p.children;for(var i=0;i<w.length;i++)w[i].style.opacity=.16+.84*clamp(k*(w.length+3)-i)});
+  var m=mark.parentNode.getBoundingClientRect(),k=soft(clamp((innerHeight-m.top)/(innerHeight*.6)));put(mark,"scale("+(2.4-1.4*k)+")",k);
+ }
+ // An element is measured where it will end up, not where the movement has put it.
+ function shift(e){return e._k===undefined?0:(1-e._k)*44}
+ function tick(){goal=scrollY;var d=goal-now;if(Math.abs(d)<.4||Math.abs(d)>vh*1.5)now=goal;else now+=d*.22;draw(now);if(now!==goal)requestAnimationFrame(tick);else busy=false}
+ function wake(){if(!busy){busy=true;requestAnimationFrame(tick)}}
+ addEventListener("scroll",wake,{passive:true});addEventListener("resize",function(){var w=wide;measure();now=scrollY;wake()});addEventListener("lang",function(){measure();now=scrollY;draw(now)});addEventListener("load",function(){measure();wake()});
+ if(document.fonts)document.fonts.ready.then(function(){measure();now=scrollY;draw(now)});
+ measure();now=scrollY;draw(now);
 })();
 </script>
 </body></html>

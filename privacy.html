@@ -1,10 +1,17 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kebijakan privasi Walvio</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head>
-<body><main>
-<a href="./">Walvio</a>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kebijakan privasi Walvio / Privacy policy</title>
+<meta name="description" content="Data apa yang dipakai Walvio dan di mana disimpannya."><meta name="theme-color" content="#000000"><meta name="color-scheme" content="dark">
+<meta property="og:title" content="Kebijakan privasi Walvio / Privacy policy"><meta property="og:description" content="Data apa yang dipakai Walvio dan di mana disimpannya."><meta property="og:image" content="https://walvio.github.io/icon.png">
+<link rel="icon" href="icon.png"><link rel="preload" href="fonts/display-600.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="home.css?v=5">
+<script>(function(){var r=document.documentElement,q=(location.search.match(/[?&]lang=(id|en)/)||[])[1]||(location.hash==="#en"?"en":""),s="";try{s=localStorage.getItem("lang")||""}catch(e){}r.lang=q||(/^(id|en)$/.test(s)?s:/^(id|in|ms|jv|su)\b/i.test(navigator.language||"")?"id":"en");r.classList.add("js")})()</script></head>
+<body>
+<header class="bar"><div class="wrap"><a class="name" href="./"><img src="icon.png" alt="" width="34" height="34">Walvio</a>
+ <div class="pick" role="group" aria-label="Bahasa / Language"><button type="button" data-lang="id" aria-label="Bahasa Indonesia">ID</button><button type="button" data-lang="en" aria-label="English">EN</button></div></div></header>
+<main class="wrap text">
+<div lang="id">
 <h1>Kebijakan privasi</h1>
-<p class="soft">Berlaku sejak 25 Desember 2026. <a href="#en">Read in English</a></p>
+<p class="soft">Berlaku sejak 25 Desember 2026.</p>
 <p>Catatan keuanganmu disimpan di HP kamu. Walvio (dulu bernama Money Pilot) tidak punya server yang menerima catatan itu, tidak menjual data, dan tidak memasang iklan.</p>
 <h2>Data yang disimpan di HP</h2>
 <p>Dompet, transaksi, tagihan, cicilan, target, foto struk atau invoice yang kamu simpan, dan nomor rekening yang kamu isi. Teks pada struk dibaca di HP memakai ML Kit dari Google. Foto dan teksnya tidak dikirim untuk itu, tetapi ML Kit dapat mengirim data teknis pemakaian ke Google.</p>
@@ -32,8 +39,8 @@
 <p>Hapus catatan di aplikasi, atau copot aplikasi untuk menghapus data di HP. Untuk backup, putuskan Google di aplikasi, lalu hapus folder Walvio di Drive (di versi lama bernama Money Pilot). Izinnya juga bisa dicabut di <a href="https://myaccount.google.com/connections">akun Google</a>. File yang pernah kamu ekspor sendiri perlu dihapus terpisah.</p>
 <h2>Perubahan dan kontak</h2>
 <p>Perubahan kebijakan ini ditulis di halaman ini beserta tanggalnya. Pertanyaan bisa dikirim ke <a href="mailto:walvio.app@gmail.com">walvio.app@gmail.com</a>.</p>
-<hr>
-<div lang="en" id="en">
+</div>
+<div lang="en">
 <h1>Privacy policy</h1>
 <p class="soft">Effective 25 December 2026.</p>
 <p>Your financial records are stored on your phone. Walvio (formerly Money Pilot) runs no server that receives them, does not sell data and shows no ads.</p>
@@ -64,4 +71,7 @@
 <h2>Changes and contact</h2>
 <p>Changes to this policy are posted on this page with their date. Send questions to <a href="mailto:walvio.app@gmail.com">walvio.app@gmail.com</a>.</p>
 </div>
-</main><footer><a href="./">Walvio</a></footer></body></html>
+</main>
+<footer><div class="wrap"><a href="mailto:walvio.app@gmail.com">walvio.app@gmail.com</a><a href="./">Walvio</a></div></footer>
+<script>document.querySelectorAll("[data-lang]").forEach(function(b){function mark(){document.querySelectorAll("[data-lang]").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.lang===document.documentElement.lang)})}mark();b.addEventListener("click",function(){document.documentElement.lang=b.dataset.lang;try{localStorage.setItem("lang",b.dataset.lang)}catch(e){}mark();dispatchEvent(new Event("lang"))})});</script>
+</body></html>
