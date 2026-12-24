@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Walvio</title>
+<meta name="description" content="Walvio, aplikasi Android untuk mencatat uang masuk dan keluar serta menyiapkan tagihan sebelum jatuh tempo.">
+<meta name="theme-color" content="#a9d3f5"><meta property="og:title" content="Walvio"><meta property="og:description" content="Uangmu tercatat, tagihanmu siap. Aplikasi Android untuk uang dan tagihan."><meta property="og:image" content="https://walvio.github.io/icon.png">
+<link rel="icon" href="icon.png"><link rel="preload" href="fonts/fira-SemiBold.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="home.css"></head>
+<body>
+<header class="hero"><div class="wrap">
+ <div class="bar"><img src="icon.png" alt="" width="44" height="44">Walvio<a href="#pasang">Cara pasang</a></div>
+ <div class="stage">
+  <div>
+   <h1>Uangmu tercatat, tagihanmu siap.</h1>
+   <p class="lead">Catat uang masuk dan keluar, simpan jadwal tagihan, dan lihat berapa yang perlu disisihkan hari ini supaya semuanya terbayar tepat waktu.</p>
+   <a class="get" data-apk aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg><span data-word>Segera tersedia</span></a>
+   <p class="fact"><span data-fact>Versi pertama dengan nama Walvio sedang disiapkan</span>. Butuh Android 8 atau lebih baru.</p>
+  </div>
+  <div class="show"><div class="phone"><div class="screen" id="demo">
+   <p class="tag">Contoh. Coba tekan Bayar.</p>
+   <div class="card"><p class="small">Total saldo</p><p class="big" id="saldo">Rp4.850.000</p></div>
+   <div class="card need"><p class="small">Kebutuhan hari ini</p><p class="big" id="need" aria-live="polite">Rp147.500</p><p class="small" id="why">supaya 3 tagihan aman</p></div>
+   <div class="card bills">
+    <div class="bill" data-n="Listrik" data-a="240000" data-d="2"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a63a" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg><span><b>Listrik</b><i class="small" style="font-style:normal">Rp240.000, besok</i></span><button class="pay" type="button" aria-label="Bayar Listrik">Bayar</button></div>
+    <div class="bill" data-n="Internet" data-a="350000" data-d="4"><svg viewBox="0 0 24 24" fill="none" stroke="#9a8cf8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 9.5a13 13 0 0 1 18 0M6.3 13a8.4 8.4 0 0 1 11.4 0M9.5 16.4a3.8 3.8 0 0 1 5 0M12 19.6v.1"/></svg><span><b>Internet</b><i class="small" style="font-style:normal">Rp350.000, 3 hari</i></span><button class="pay" type="button" aria-label="Bayar Internet">Bayar</button></div>
+    <div class="bill" data-n="Air" data-a="95000" data-d="9"><svg viewBox="0 0 24 24" fill="none" stroke="#6bb6ef" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5s6.2 6.6 6.2 11a6.2 6.2 0 0 1-12.4 0c0-4.400 6.200-11 6.200-11z"/></svg><span><b>Air</b><i class="small" style="font-style:normal">Rp95.000, 8 hari</i></span><button class="pay" type="button" aria-label="Bayar Air">Bayar</button></div>
+   </div>
+   <button class="again" type="button" id="again" hidden>Ulangi contoh</button>
+   <div class="nav" aria-hidden="true"><i class="on"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5.500v-5h-5v5H4z"/></svg>Beranda</i><i><svg viewBox="0 0 24 24"><path d="M4 7.500h16v12H4zM4 7.500l11-3v3M15.500 13.500h4.500"/></svg>Dompet</i><i><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 8 8h-8z"/></svg>Anggaran</i><i><svg viewBox="0 0 24 24"><path d="m4 17 5-6 4 3.500L20 7"/></svg>Wawasan</i></div>
+  </div></div></div>
+ </div>
+</div></header>
+<main>
+<section class="promise"><div class="wrap"><div>
+ <h2>Jatuh tempo tidak pernah memotong saldo sendiri.</h2>
+ <p>Tagihan yang lewat tanggalnya tetap menunggu kamu. Saldo baru berkurang setelah kamu menekan bayar, dan kalau dompetmu lebih dari satu, kamu yang memilih bayarnya dari mana.</p>
+</div><div></div></div></section>
+
+<section class="block"><div class="wrap">
+ <h2>Mulai gratis, tambah kalau perlu.</h2>
+ <p class="lede">Fitur Premium terlihat dengan gembok di aplikasi, dan bisa diminta dari sana.</p>
+ <div class="plans">
+  <div class="plan free"><h3>Gratis</h3><ul>
+   <li>Satu dompet</li><li>Catatan pemasukan dan pengeluaran</li><li>Kategori, riwayat, dan pencarian</li><li>Anggaran bulanan</li><li>Tiga tagihan</li><li>Ekspor dan pulihkan cadangan</li><li>Kunci aplikasi dan sembunyikan saldo</li></ul></div>
+  <div class="plan more"><h3>Premium</h3><ul>
+   <li>Dompet tanpa batas dan transfer</li><li>Kebutuhan per hari menurut jatuh tempo</li><li>Tagihan tanpa batas, langganan, dan cicilan</li><li>Target tabungan</li><li>Scan struk, nominal dan toko terisi sendiri</li><li>Backup otomatis ke Google Drive milikmu</li><li>Wawasan lengkap, Food Atlas, dan alat lainnya</li></ul>
+   <p>Kalau masa Premium habis, semua catatanmu tetap ada.</p></div>
+ </div>
+</div></section>
+
+<section class="block" id="pasang"><div class="wrap">
+ <h2>Cara pasang</h2>
+ <ol class="steps">
+  <li><div><h3>Unduh lewat HP Android</h3><p>Ukurannya cukup besar, jadi sebaiknya pakai Wi-Fi.</p></div></li>
+  <li><div><h3>Buka file yang terunduh</h3><p>Tekan pemberitahuan unduhan, atau cari Walvio di folder Download.</p></div></li>
+  <li><div><h3>Izinkan pemasangan</h3><p>Android menanyakan ini karena Walvio belum ada di Play Store. Izinnya bisa dimatikan lagi setelah selesai.</p></div></li>
+  <li><div><h3>Buka dan mulai mencatat</h3><p>Masuk dengan Google atau lewati dulu. Versi berikutnya ditawarkan langsung di dalam aplikasi.</p></div></li>
+ </ol>
+ <div class="under"><a class="get" data-apk aria-disabled="true"><span data-word>Segera tersedia</span></a><p class="fact"><span data-fact></span></p></div>
+</div></section>
+
+<section class="block"><div class="wrap data">
+ <h2>Catatanmu ada di HP kamu.</h2>
+ <div>
+  <p>Walvio tidak punya server yang menerima catatan keuanganmu. Kalau kamu masuk dengan Google, aplikasi hanya membaca nama dan email.</p>
+  <p>Backup ke Google Drive itu pilihan. Kalau kamu menghubungkannya, Walvio menyimpan salinan catatanmu ke folder Walvio di Drive milikmu, supaya bisa dipulihkan saat ganti HP. Aplikasi hanya bisa membuka file yang dibuatnya sendiri.</p>
+  <p><a href="privacy.html">Baca kebijakan privasi</a></p>
+ </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p class="en" lang="en">Walvio is an Android app for recording income, spending and transfers, and for planning bills. If you connect a Google account, the app saves a backup of your records to a Walvio folder in your own Google Drive so you can restore them on another phone. It can only open files it created itself.</p>
+ <p><a href="privacy.html">Kebijakan privasi / Privacy policy</a></p>
+ <p><a href="mailto:walvio.app@gmail.com">walvio.app@gmail.com</a></p>
+</div></footer>
+<script>
+(function(){
+ var demo=document.getElementById("demo"),saldo=document.getElementById("saldo"),need=document.getElementById("need"),why=document.getElementById("why"),again=document.getElementById("again");
+ var rp=function(n){return "Rp"+Math.round(n).toLocaleString("id-ID")},start=4850000,balance=start,rows=[].slice.call(demo.querySelectorAll(".bill")),first=rows.map(function(r){return r.innerHTML}),timer=0;
+ var check='<span class="done" style="flex:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></span>';
+ function count(from,to){cancelAnimationFrame(timer);if(matchMedia("(prefers-reduced-motion:reduce)").matches){saldo.textContent=rp(to);return}var t0=performance.now();(function step(t){var p=Math.min(1,Math.max(0,(t-t0)/450)),e=1-Math.pow(1-p,3);saldo.textContent=rp(from+(to-from)*e);if(p<1)timer=requestAnimationFrame(step)})(t0)}
+ function plan(){var open=rows.filter(function(r){return !r.paid}),sum=0,most=0;open.forEach(function(r){sum+=+r.dataset.a;most=Math.max(most,sum/r.dataset.d)});need.textContent=rp(Math.ceil(most/500)*500);why.textContent=open.length?"supaya "+open.length+" tagihan aman":"Semua tagihan sudah dibayar";again.hidden=open.length===rows.length}
+ demo.addEventListener("click",function(e){var b=e.target.closest(".pay");if(!b)return;var r=b.closest(".bill");r.paid=true;var a=+r.dataset.a;b.outerHTML=check;r.querySelector(".small").textContent=rp(a)+", lunas";count(balance,balance-a);balance-=a;plan();var next=demo.querySelector(".pay");(next||again).focus({preventScroll:true})});
+ again.addEventListener("click",function(){rows.forEach(function(r,i){r.paid=false;r.innerHTML=first[i]});count(balance,start);balance=start;plan();demo.querySelector(".pay").focus({preventScroll:true})});
+ // Always offer the newest version.
+ fetch("https://api.github.com/repos/walvio/app/releases/latest").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(v){
+  var a=(v.assets||[]).filter(function(x){return /^Walvio-\d+\.apk$/.test(x.name)})[0];
+  if(!a||!/^v\d+(\.\d+){2}$/.test(v.tag_name))return;
+  var link="https://github.com/walvio/app/releases/download/"+v.tag_name+"/"+a.name,fact="Versi "+v.tag_name.slice(1)+", "+Math.round(a.size/1e6)+" MB";
+  document.querySelectorAll("[data-apk]").forEach(function(x){x.href=link;x.removeAttribute("aria-disabled")});document.querySelectorAll("[data-word]").forEach(function(x){x.textContent="Download untuk Android"});document.querySelectorAll("[data-fact]").forEach(function(x){x.textContent=fact})
+ }).catch(function(){});
+})();
+</script>
+</body></html>
