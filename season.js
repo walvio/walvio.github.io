@@ -36,13 +36,17 @@
  var box=document.createElement("div");box.className="season";box.setAttribute("aria-hidden","true");
  var pic='<svg viewBox="0 0 172 150" fill="none">'+ART[name]+"</svg>";
  box.innerHTML='<canvas></canvas><div class="side">'+pic+'</div><div class="side left">'+pic+"</div>";hero.insertBefore(box,hero.firstChild);
+ // The end of the page gets the same air, and the big logo its own hat.
+ var end=document.querySelector(".last"),big=document.getElementById("mark"),air=document.createElement("div");air.className="season end";air.setAttribute("aria-hidden","true");end.insertBefore(air,end.firstChild);
+ var top=document.createElementNS("http://www.w3.org/2000/svg","svg");top.setAttribute("viewBox","0 0 660 660");top.setAttribute("class","crown");top.setAttribute("fill","none");top.innerHTML="<g>"+HAT[name]+"</g>";big.appendChild(top);
+ if(name==="natal")[].slice.call(document.querySelectorAll(".get")).forEach(function(b){var s=document.createElement("i");s.className="drift";s.innerHTML='<svg viewBox="0 0 240 22" preserveAspectRatio="none"><path fill="#eef3f7" d="M6 20C4 13 12 9 22 11 30 3 46 4 54 9 66 2 84 3 94 8 108 1 128 2 138 8 150 2 168 3 178 9 190 4 206 5 214 11 226 9 236 13 234 20 206 14 190 21 168 17 150 14 136 20 114 17 92 14 74 21 54 17 36 14 20 16 6 20Z"/></svg>';b.appendChild(s);b.addEventListener("pointerdown",function(){b.classList.add("shake");setTimeout(function(){b.classList.remove("shake")},900)})});
  var hangs=[].slice.call(box.querySelectorAll(".hang,.branch")).map(function(e,i){var b=e.classList.contains("branch");return{e:e,x:b?172:+e.dataset.x,y:b?0:+e.dataset.y,a:still?0:(b?-9:(i%2?16:-20)),v:0,k:b?.02:.012+.003*(i%3),d:b?.93:.984,w:b?.12:1,t:i*1.7}});
  function place(h){h.e.setAttribute("transform","rotate("+h.a.toFixed(2)+" "+h.x+" "+h.y+")")}
  hangs.forEach(place);
 
  // Small things in the air.
- var c=box.querySelector("canvas"),g=c.getContext("2d"),W=0,H=0,P=[],B=[],T=6.2832,rnd=function(a,b){return a+Math.random()*(b-a)};
- function size(){var r=box.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0)}
+ var c=box.querySelector("canvas"),g=c.getContext("2d",{willReadFrequently:true}),W=0,H=0,P=[],B=[],T=6.2832,rnd=function(a,b){return a+Math.random()*(b-a)};
+ function size(){var r=c.parentNode.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5);W=r.width;H=r.height;c.width=W*d;c.height=H*d;g.setTransform(d,0,0,d,0,0)}
  function flake(top){return{x:rnd(0,W),y:top?-8:rnd(0,H),r:rnd(1,3.1),s:rnd(.25,.95),p:rnd(0,T),q:rnd(.006,.02)}}
  function petal(top){return{x:rnd(0,W),y:top?-10:rnd(0,H),r:rnd(3,5.5),s:rnd(.3,.75),p:rnd(0,T),q:rnd(.01,.026),c:Math.random()<.6?"#d9707c":"#e6bd5a"}}
  function glint(){return{x:rnd(0,W),y:rnd(64,H*.88),r:rnd(1.4,3.6),p:rnd(0,T),q:rnd(.012,.035)}}
@@ -61,11 +65,15 @@
   rockets=rockets.filter(function(r){r.l=Math.min(1,r.l+.022);var e=1-Math.pow(1-r.l,2.2),y=r.y+(r.ty-r.y)*e,x=r.x+(r.tx-r.x)*e,b=Math.max(0,r.l-.09),eb=1-Math.pow(1-b,2.2);g.globalAlpha=.85*(1-r.l*.6);g.strokeStyle="#f3dfa4";g.lineWidth=2;g.lineCap="round";g.beginPath();g.moveTo(r.x+(r.tx-r.x)*eb,r.y+(r.ty-r.y)*eb);g.lineTo(x,y);g.stroke();if(r.l<1)return true;var s=FIRE[Math.floor(rnd(0,FIRE.length))];burst(x,y,Math.round(rnd(20,30)),[s[0]],rnd(3.1,4.4));burst(x,y,11,[s[1]],1.7);return false});
   g.lineCap="round";B=B.filter(function(p){p.vx*=.965;p.vy=p.vy*.965+.022;var ax=p.x-p.vx*3.4,ay=p.y-p.vy*3.4;p.x+=p.vx;p.y+=p.vy;p.l-=p.f;if(p.l<=0)return false;g.globalAlpha=Math.min(1,p.l*1.6);if(p.round){g.fillStyle=p.c;g.beginPath();g.arc(p.x,p.y,p.round*(.5+.5*p.l),0,T);g.fill()}else{g.strokeStyle=p.c;g.lineWidth=2.4*p.l+.4;g.beginPath();g.moveTo(ax,ay);g.lineTo(p.x,p.y);g.stroke()}return true});
   g.globalAlpha=1;
+  // The air thins out at the lower edge. Done in the picture: a mask on top of it made some phones show broken stripes.
+  var z=g.createLinearGradient(0,H-190,0,H);z.addColorStop(0,"rgba(0,0,0,0)");z.addColorStop(1,"#000");g.globalCompositeOperation="destination-out";g.fillStyle=z;g.fillRect(0,H-190,W,190);g.globalCompositeOperation="source-over";
  }
- var on=false,seen=true;
- function frame(){
+ var on=false,seen=true,inHero=true,inEnd=false,past=0;
+ // One canvas serves both ends of the page.
+ function move(){seen=inHero||inEnd;var to=inEnd&&!inHero?air:box;if(c.parentNode!==to){to.insertBefore(c,to.firstChild);B=[];rockets=[];size();fill()}go()}
+ function frame(now){
   if(!seen||document.hidden){on=false;return}
-  requestAnimationFrame(frame);time++;
+  requestAnimationFrame(frame);if(now-past<13)return;past=now;time++;
   var y=scrollY,push=Math.max(-26,Math.min(26,y-last));last=y;wind+=(push-wind)*.16;
   hangs.forEach(function(h){h.v+=(-h.a*h.k)+wind*.016*h.w*(h.x%2?1:-1)+Math.sin(time*.013+h.t)*.012*h.w;h.v*=h.d;h.a+=h.v;place(h)});
   if(name==="baru"&&time>=next){rocket(rnd(W*.12,W*.88),rnd(96,Math.max(120,Math.min(H*.34,250))));next=time+rnd(48,120)}
@@ -75,11 +83,12 @@
  size();fill();
  if(still){if(name==="baru"){[[.2,130,2.9],[.8,112,3.6]].forEach(function(q,j){burst(W*q[0],q[1],22,FIRE[j],q[2])});for(var i=0;i<16;i++)paint()}else paint();return}
  // A tap answers with something of the season, and pushes what hangs nearby.
- hero.addEventListener("pointerdown",function(e){var r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+ [hero,end].forEach(function(area){area.addEventListener("pointerdown",function(e){var r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
   if(name==="baru")rocket(x,y);else if(name==="natal")burst(x,y,14,["#eef3f7"],2.3,2.6);else if(name==="imlek")burst(x,y,16,["#e6bd5a","#d9553d"],2.9,2.8);else burst(x,y,14,["#e2b84f","#63c7ba"],2.5,2.3);
-  hangs.forEach(function(h){var q=h.e.getBoundingClientRect(),dx=q.left+q.width/2-e.clientX,dy=q.top+q.height/2-e.clientY,d=Math.sqrt(dx*dx+dy*dy);if(d<170)h.v+=(dx<0?1:-1)*(1-d/170)*3.4*(h.w<1?.3:1)})});
+  hangs.forEach(function(h){var q=h.e.getBoundingClientRect(),dx=q.left+q.width/2-e.clientX,dy=q.top+q.height/2-e.clientY,d=Math.sqrt(dx*dx+dy*dy);if(d<170)h.v+=(dx<0?1:-1)*(1-d/170)*3.4*(h.w<1?.3:1)})})});
  addEventListener("resize",function(){var w=W;size();if(Math.abs(W-w)>40)fill()});
- document.addEventListener("visibilitychange",go);
- if("IntersectionObserver" in window)new IntersectionObserver(function(x){seen=x[x.length-1].isIntersecting;go()}).observe(hero);
+ document.addEventListener("visibilitychange",function(){if(!document.hidden)size();go()});addEventListener("pageshow",function(){size();go()});
+ if("IntersectionObserver" in window){new IntersectionObserver(function(x){inHero=x[x.length-1].isIntersecting;move()}).observe(hero);new IntersectionObserver(function(x){inEnd=x[x.length-1].isIntersecting;move()}).observe(end);
+  new IntersectionObserver(function(x,o){if(x[x.length-1].isIntersecting){big.classList.add("on");o.disconnect()}},{threshold:.9}).observe(end.querySelector("h2"))}else big.classList.add("on");
  go();
 })();
