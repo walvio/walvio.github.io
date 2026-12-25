@@ -204,3 +204,7 @@ html:not(.move) .scene2{height:auto}html:not(.move) .scene2 .pin{position:relati
 html:not(.js) :is(.try,.town,.wall){display:none}
 .made b .t{justify-items:end}
 html[lang=id] .try h2 .t>[lang=en],html[lang=en] .try h2 .t>[lang=id]{display:none}
+/* The hidden language takes no room in these, so symbol and words stay together and centered. */
+html[lang=id] :is(.tours,.ghost) .t>[lang=en],html[lang=en] :is(.tours,.ghost) .t>[lang=id]{display:none}
+.tours .chip{justify-content:center}
+.app .chart,.mini .chart{margin-right:.45em}
