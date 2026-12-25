@@ -3,7 +3,7 @@
 <title>Walvio</title>
 <meta name="description" content="Aplikasi Android untuk mencatat uang masuk dan keluar serta menyiapkan tagihan sebelum jatuh tempo."><meta name="theme-color" content="#000000"><meta name="color-scheme" content="dark">
 <meta property="og:title" content="Walvio"><meta property="og:description" content="Aplikasi Android untuk mencatat uang masuk dan keluar serta menyiapkan tagihan sebelum jatuh tempo."><meta property="og:image" content="https://walvio.github.io/logo.png">
-<link rel="icon" href="logo.png"><link rel="preload" href="fonts/display-600.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="home.css?v=12">
+<link rel="icon" href="logo.png"><link rel="preload" href="fonts/display-600.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="home.css?v=13"><link rel="stylesheet" href="app.css?v=1">
 <script>(function(){var r=document.documentElement,q=(location.search.match(/[?&]lang=(id|en)/)||[])[1]||(location.hash==="#en"?"en":""),s="";try{s=localStorage.getItem("lang")||""}catch(e){}r.lang=q||(/^(id|en)$/.test(s)?s:/^(id|in|ms|jv|su)\b/i.test(navigator.language||"")?"id":"en");r.classList.add("js")})()</script></head>
 <body>
 <header class="bar"><div class="wrap"><a class="name" href="./"><img src="logo.svg" alt="" width="34" height="34">Walvio</a>
@@ -12,8 +12,8 @@
 <section class="hero"><div class="wrap">
  <h1><span class="t"><span lang="id">Uangmu tercatat, tagihanmu siap.</span><span lang="en">Money noted, bills covered.</span></span></h1>
  <p class="lead"><span class="t"><span lang="id">Catat uang masuk dan keluar, lalu lihat berapa yang perlu disisihkan hari ini supaya semua tagihan terbayar.</span><span lang="en">Record what comes in and goes out, and see how much to set aside today so every bill gets paid.</span></span></p>
- <a class="get " data-apk href="https://github.com/walvio/app/releases/download/v5.13.7/Walvio-145.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/></svg><span class="t"><span lang="id">Download untuk Android</span><span lang="en">Download for Android</span></span></a>
- <p class="fact"><span data-fact><span class="t"><span lang="id">Versi 5.13.7, 76 MB</span><span lang="en">Version 5.13.7, 76 MB</span></span></span></p>
+ <a class="get " data-apk href="https://github.com/walvio/app/releases/download/v5.15.4/Walvio-152.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/></svg><span class="t"><span lang="id">Download untuk Android</span><span lang="en">Download for Android</span></span></a>
+ <p class="fact"><span data-fact><span class="t"><span lang="id">Versi 5.15.4, 76 MB</span><span lang="en">Version 5.15.4, 76 MB</span></span></span></p>
 </div></section>
 
 <section class="story" id="story"><div class="stage">
@@ -46,6 +46,37 @@
  <p class="words" lang="en">A due date never takes money on its own. A bill waits until you pay it, from the wallet you choose.</p>
 </div></section>
 
+<section class="try" id="coba"><div class="wrap">
+ <h2><span class="t"><span lang="id">Coba Walvio di sini.</span><span lang="en">Try Walvio right here.</span></span></h2>
+ <p class="lead"><span class="t"><span lang="id">Tekan, geser, dan catat sesukamu. Datanya cuma contoh dan hilang saat halaman ditutup.</span><span lang="en">Tap, drag and record as you like. The data is only an example and is gone when you close the page.</span></span></p>
+ <div class="tours" role="group" aria-label="Contoh fitur / Features"><button class="chip" type="button" data-tour="add" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" style="stroke:#5fd39c" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="t"><span lang="id">Catat transaksi</span><span lang="en">Add a transaction</span></span></button><button class="chip" type="button" data-tour="pay" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" style="stroke:#6bb6ef" aria-hidden="true"><path d="M5 6h14v13H5zM5 10h14M9 4v3M15 4v3"/></svg><span class="t"><span lang="id">Bayar tagihan</span><span lang="en">Pay a bill</span></span></button><button class="chip" type="button" data-tour="goal" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" style="stroke:#a08ff5" aria-hidden="true"><path d="M8 3h8a1.500 1.500 0 0 1 1.500 1.500v15A1.500 1.500 0 0 1 16 21H8a1.500 1.500 0 0 1-1.500-1.500v-15A1.500 1.500 0 0 1 8 3zM11 18h2"/></svg><span class="t"><span lang="id">Isi tabungan</span><span lang="en">Fill a goal</span></span></button><button class="chip" type="button" data-tour="scan" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" style="stroke:#5cc4c9" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M8 9h8M8 12h8M8 15h5"/></svg><span class="t"><span lang="id">Scan struk</span><span lang="en">Scan a receipt</span></span></button><button class="chip" type="button" data-tour="atlas" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" style="stroke:#e88aa6" aria-hidden="true"><path d="M7 4v5a2.500 2.500 0 0 0 5 0V4M9.500 4v16M17 4c-2 1-2.500 4-2.500 7v2H17zM17 13v7"/></svg><span class="t"><span lang="id">Food Atlas</span><span lang="en">Food Atlas</span></span></button><button class="chip" type="button" data-tour="concert" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" style="stroke:#ef7f7f" aria-hidden="true"><path d="M4 7h16v3.500a1.800 1.800 0 0 0 0 3.500V17H4v-3a1.800 1.800 0 0 0 0-3.500zM14 7v10"/></svg><span class="t"><span lang="id">Konser</span><span lang="en">Concerts</span></span></button><button class="chip" type="button" data-tour="look" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" style="stroke:#e6a24e" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8M12 3v1.500M12 19.500V21M3 12h1.500M19.500 12H21M5.700 5.700l1 1M17.300 17.300l1 1M5.700 18.300l1-1M17.300 6.700l1-1"/></svg><span class="t"><span lang="id">Mode terang</span><span lang="en">Light mode</span></span></button></div>
+ <button class="ghost" type="button" id="tourbtn"><span class="a"><span class="t"><span lang="id">Putar tur lengkap</span><span lang="en">Play the full tour</span></span></span><span class="b"><span class="t"><span lang="id">Hentikan tur</span><span lang="en">Stop the tour</span></span></span></button>
+ <p class="note"><span class="t"><span lang="id">Sebagian fitur di contoh ini termasuk Premium.</span><span lang="en">Some features in this example are part of Premium.</span></span></p>
+ <div class="app" id="app"><div class="screen">
+  <div class="view"></div>
+  <div class="dock"><div><button type="button" data-do="tab" data-a="home"><svg class="i" viewBox="0 0 24 24" style="stroke:currentColor" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5.500v-5h-5v5H4z"/></svg><span class="hid"><span class="t"><span lang="id">Beranda</span><span lang="en">Home</span></span></span></button><button type="button" data-do="tab" data-a="wallets"><svg class="i" viewBox="0 0 24 24" style="stroke:currentColor" aria-hidden="true"><path d="M4 7.500h16v12H4zM4 7.500l11-3v3M15.500 13.500h4.500"/></svg><span class="hid"><span class="t"><span lang="id">Dompet</span><span lang="en">Wallets</span></span></span></button><button type="button" data-do="tab" data-a="budget"><svg class="i" viewBox="0 0 24 24" style="stroke:currentColor" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8h-8z"/></svg><span class="hid"><span class="t"><span lang="id">Anggaran</span><span lang="en">Budget</span></span></span></button><button type="button" data-do="tab" data-a="insights"><svg class="i" viewBox="0 0 24 24" style="stroke:currentColor" aria-hidden="true"><path d="m4 17 5-6 4 3.500L20 7"/></svg><span class="hid"><span class="t"><span lang="id">Wawasan</span><span lang="en">Insights</span></span></span></button></div><button type="button" class="fab" data-do="sheet" data-a="add"><svg class="i" viewBox="0 0 24 24" style="stroke:currentColor" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="hid"><span class="t"><span lang="id">Catat transaksi</span><span lang="en">Add a transaction</span></span></span></button></div>
+  <div class="page"></div>
+  <div class="shade"><div class="sheet" role="dialog" aria-label="Walvio"></div></div>
+  <div class="snack" role="status"></div>
+ </div><div class="finger" aria-hidden="true"></div></div>
+</div></section>
+
+<section class="scene2 slip"><div class="pin">
+ <h2><span class="t"><span lang="id">Foto struknya, datanya terisi.</span><span lang="en">Snap the receipt, skip the typing.</span></span></h2>
+ <p class="sub"><span class="t"><span lang="id">Toko, tanggal, barang, dan total terbaca. Kamu tinggal periksa, lalu simpan.</span><span lang="en">Store, date, items and total are read. You check them, then save.</span></span></p>
+ <div class="turn" aria-hidden="true"><div class="big3" id="slip"><b data-l>MINIMARKET</b><p class="d" data-l>20/12/2026 18:42</p><hr><p data-l><span>Beras 5 kg</span><span>78.000</span></p><p data-l><span>Telur 1 kg</span><span>29.500</span></p><p data-l><span>Kopi bubuk</span><span>18.500</span></p><hr><p class="z" data-l><span>TOTAL</span><span>126.000</span></p><p data-l><span>TUNAI</span><span>150.000</span></p><p data-l><span>KEMBALI</span><span>24.000</span></p><u></u></div>
+  <div class="made" id="made"><div class="sumx"><b id="madetotal">Rp126.000</b><span class="okx"><svg viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg><span class="t"><span lang="id">Terbaca</span><span lang="en">Read</span></span></span></div><div><span><span class="t"><span lang="id">Toko</span><span lang="en">Store</span></span></span><b>Minimarket</b></div><div><span><span class="t"><span lang="id">Tanggal</span><span lang="en">Date</span></span></span><b><span class="t"><span lang="id">20 Des, 18:42</span><span lang="en">20 Dec, 18:42</span></span></b></div><div><span><span class="t"><span lang="id">Kategori</span><span lang="en">Category</span></span></span><b><span class="t"><span lang="id">Belanja</span><span lang="en">Shopping</span></span></b></div><div><span><span class="t"><span lang="id">Barang</span><span lang="en">Items</span></span></span><b>3</b></div></div></div>
+</div></section>
+
+<section class="scene2 town"><div class="pin">
+ <div class="ground" aria-hidden="true"><svg class="land2" viewBox="0 0 1000 1000"></svg></div><div class="veil"></div><div class="veil low"></div>
+ <div class="fallen" aria-hidden="true"></div>
+ <h2><span class="t"><span lang="id">Semua tempat makanmu di satu peta.</span><span lang="en">Every place you eat, on one map.</span></span></h2>
+ <p class="sub"><span class="t"><span lang="id">Ikonnya menunjukkan jenis tempat. Yang berdekatan bergabung jadi satu angka.</span><span lang="en">The symbol shows what a place is. Those close together join into one number.</span></span></p>
+</div></section>
+
+<section class="wall"><h2 class="rise"><span class="t"><span lang="id">Semua di satu aplikasi.</span><span lang="en">All of it in one app.</span></span></h2><div class="rows" aria-hidden="true" inert><div class="lean"></div></div></section>
+
 <section class="block"><div class="wrap">
  <h2 class="rise"><span class="t"><span lang="id">Mulai gratis.<br>Tambah kalau perlu.</span><span lang="en">Start free.<br>Add more if needed.</span></span></h2>
  <div class="plans">
@@ -72,8 +103,8 @@
 <section class="last"><div class="wrap">
  <span id="mark"><img src="logo.png" alt="" width="132" height="132"></span>
  <h2>Walvio.</h2>
- <a class="get " data-apk href="https://github.com/walvio/app/releases/download/v5.13.7/Walvio-145.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/></svg><span class="t"><span lang="id">Download untuk Android</span><span lang="en">Download for Android</span></span></a>
- <p class="fact"><span data-fact><span class="t"><span lang="id">Versi 5.13.7, 76 MB</span><span lang="en">Version 5.13.7, 76 MB</span></span></span></p>
+ <a class="get " data-apk href="https://github.com/walvio/app/releases/download/v5.15.4/Walvio-152.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/></svg><span class="t"><span lang="id">Download untuk Android</span><span lang="en">Download for Android</span></span></a>
+ <p class="fact"><span data-fact><span class="t"><span lang="id">Versi 5.15.4, 76 MB</span><span lang="en">Version 5.15.4, 76 MB</span></span></span></p>
 </div></section>
 </main>
 <footer><div class="wrap"><a href="mailto:walvio.app@gmail.com">walvio.app@gmail.com</a><a href="privacy.html"><span class="t"><span lang="id">Kebijakan privasi</span><span lang="en">Privacy policy</span></span></a></div></footer>
@@ -142,5 +173,7 @@
  measure();now=scrollY;draw(now);
 })();
 </script>
+<script src="app.js?v=1"></script>
+<script src="scenes.js?v=1"></script>
 <script src="season.js?v=2"></script>
 </body></html>
