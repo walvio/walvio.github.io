@@ -184,6 +184,30 @@ var atlas=(function(){
 function PIN(k){return'<svg viewBox="0 0 40 50" aria-hidden="true"><path class="pb" d="M20 48.400C15 37 3 32 3 18.500a17 17 0 0 1 34 0C37 32 25 37 20 48.400z"/><path class="pg" transform="translate(9.500 7.500) scale(.875)" d="'+P[k]+'"/></svg>'}
 window.walvioPin=PIN;window.walvioPlaces=PINS;
 
+/* The row of features moves along by itself. A touch stops it; three seconds after the last one it goes on. */
+(function(){
+ var row=$(".tours"),set=all(".chip",row),pos=0,hold=false,until=0,last=0,seen=false,running=false;if(still)return;
+ for(var c=0;c<2;c++)set.forEach(function(b){var n=b.cloneNode(true);n.classList.add("copy");n.tabIndex=-1;n.setAttribute("aria-hidden","true");row.appendChild(n)});
+ row.classList.add("belt");
+ function width(){return row.children[set.length].offsetLeft-row.children[0].offsetLeft}
+ function rest(){until=performance.now()+3000}
+ function step(t){
+  if(!seen){running=false;return}
+  var d=Math.min(t-last,50),w=width();last=t;
+  if(w>0&&row.scrollWidth>row.clientWidth+4){
+   // Moved by the visitor, or still gliding after a swipe.
+   if(Math.abs(row.scrollLeft-pos)>2){pos=row.scrollLeft;rest()}
+   if(!hold&&t>until){pos+=d*.036;if(pos>=w*1.5)pos-=w;if(pos<w*.5)pos+=w;row.scrollLeft=pos}
+  }
+  requestAnimationFrame(step)
+ }
+ row.addEventListener("touchstart",function(){hold=true},{passive:true});["touchend","touchcancel"].forEach(function(n){row.addEventListener(n,function(){hold=false;rest()},{passive:true})});
+ row.addEventListener("pointerenter",function(e){if(e.pointerType==="mouse")hold=true});row.addEventListener("pointerleave",function(e){if(e.pointerType==="mouse"){hold=false;rest()}});
+ row.addEventListener("focusin",function(e){if(e.target.matches(":focus-visible"))hold=true});row.addEventListener("focusout",function(){hold=false;rest()});
+ pos=row.scrollLeft=width();
+ new IntersectionObserver(function(e){seen=e[0].isIntersecting;if(seen&&!running){running=true;last=performance.now();requestAnimationFrame(step)}}).observe(row)
+})();
+
 /* The guided tour presses the same buttons a visitor would. */
 var TOUR={
  add:[["reset"],["[data-do=sheet][data-a=add]"],["[data-do=key][data-a='2']"],["[data-do=key][data-a='5']"],["[data-do=key][data-a='000']"],["[data-do=store][data-a='Kopi Pagi']"],[".hint .solid",1100],[".sheet .cta",700],["wait",1500]],
@@ -194,7 +218,7 @@ var TOUR={
  concert:[["home"],["[data-do=page][data-a=tools]",500],["[data-do=page][data-a=concerts]",600],["[data-do=show][data-a='0']",600],["[data-do=ticket][data-a='1']",600],["[data-do=plan]",1000],["wait",1700]],
  look:[["home"],["[data-do=sheet][data-a=set]",400],["[data-do=theme][data-a='1']",700],["[data-do=close]",900],["[data-do=tab][data-a=insights]",600],["[data-do=seg][data-a=shop].chip2",700],["[data-do=tab][data-a=budget]",900],["wait",1100],["[data-do=tab][data-a=wallets]",400],["wait",900],["dark"]]
 },ORDER=["add","pay","goal","scan","atlas","concert","look"],runId=0,arm=0,auto=false,playing="",picks=all("[data-tour]"),toggle=$("#tourbtn");
-function mark(k){playing=k;picks.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.tour===k)});if(k){var b=$('[data-tour="'+k+'"]');if(b){var p=b.parentNode;if(p.scrollWidth>p.clientWidth)p.scrollTo({left:b.offsetLeft-(p.clientWidth-b.offsetWidth)/2,behavior:"smooth"})}}toggle.classList.toggle("run",!!k)}
+function mark(k){playing=k;picks.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.tour===k)});if(k){var b=$('[data-tour="'+k+'"]');if(b){var p=b.parentNode;if(!p.classList.contains("belt")&&p.scrollWidth>p.clientWidth)p.scrollTo({left:b.offsetLeft-(p.clientWidth-b.offsetWidth)/2,behavior:"smooth"})}}toggle.classList.toggle("run",!!k)}
 function stop(){clearTimeout(arm);runId++;finger.classList.remove("on","press");if(playing)mark("")}
 function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
 function find(sel){return all(sel,host).filter(function(e){return !e.closest("[inert]")&&e.getClientRects().length})[0]}

@@ -3,7 +3,7 @@
 .try .wrap{display:grid;justify-items:center;text-align:center}
 .try h2{max-width:11em}
 .try .lead{margin-top:16px}
-.tours{display:flex;gap:9px;margin:30px 0 26px;max-width:100vw;overflow-x:auto;padding:4px 24px 8px;scrollbar-width:none;scroll-snap-type:x proximity}
+.tours{display:flex;gap:9px;margin:30px 0 26px;max-width:100vw;overflow-x:auto;padding:4px 24px 8px;scrollbar-width:none}
 .tours::-webkit-scrollbar{display:none}
 .tours .chip{border:0;font-family:inherit;cursor:pointer;gap:9px;flex:none;color:#d5d8dc;box-shadow:inset 0 1px 0 rgba(255,255,255,.13),inset 0 0 0 1px rgba(255,255,255,.05)}
 .tours .chip svg{width:19px;height:19px}
@@ -208,3 +208,4 @@ html[lang=id] .try h2 .t>[lang=en],html[lang=en] .try h2 .t>[lang=id]{display:no
 html[lang=id] :is(.tours,.ghost) .t>[lang=en],html[lang=en] :is(.tours,.ghost) .t>[lang=id]{display:none}
 .tours .chip{justify-content:center}
 .app .chart,.mini .chart{margin-right:.45em}
+@media (min-width:1000px){.tours .copy{display:none}}
