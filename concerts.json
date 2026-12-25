@@ -1,0 +1,1178 @@
+{
+ "version": 1,
+ "updated": "2026-12-25",
+ "concerts": [
+  {
+   "id": "nflying-surabaya-2027",
+   "name": "N.Flying",
+   "title": "&CON5 : into REM",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "venue": "Jawa Pos Arena",
+   "city": "Surabaya",
+   "tickets": [
+    {
+     "name": "Cockpit",
+     "price": 3200000
+    },
+    {
+     "name": "Cloud 9",
+     "price": 3200000
+    },
+    {
+     "name": "Runway Soundcheck",
+     "price": 2800000
+    },
+    {
+     "name": "Runway Hi-touch",
+     "price": 2800000
+    },
+    {
+     "name": "Skyline",
+     "price": 1900000
+    },
+    {
+     "name": "Horizon",
+     "price": 1200000
+    }
+   ],
+   "source": "https://www.idntimes.com/korea/kpop/harga-tiket-konser-n-flying-di-surabaya-2027-dan-cara-belinya-00-syg99-gc5vqs",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "blondish-bali-2027",
+   "name": "BLOND:ISH",
+   "date": "2027-01-09",
+   "time": "15:00",
+   "venue": "Savaya",
+   "city": "Bali",
+   "tickets": [
+    {
+     "name": "Early Bird",
+     "price": 600000,
+     "sold": true
+    }
+   ],
+   "source": "https://www.savaya.com/event-calendar/january-9-2027",
+   "checked": "2026-12-25",
+   "note": "Khusus usia 21 tahun ke atas.",
+   "noteEn": "Ages 21 and over only."
+  },
+  {
+   "id": "nflying-jakarta-2027",
+   "name": "N.Flying",
+   "title": "&CON5 : into REM",
+   "date": "2027-01-10",
+   "time": "19:00",
+   "venue": "GBK Basket Hall",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "Cockpit",
+     "price": 3400000
+    },
+    {
+     "name": "Cloud 9",
+     "price": 3400000
+    },
+    {
+     "name": "Runway",
+     "price": 3000000
+    },
+    {
+     "name": "Skyline",
+     "price": 2500000
+    },
+    {
+     "name": "Horizon",
+     "price": 1400000
+    }
+   ],
+   "source": "https://www.idntimes.com/korea/kpop/harga-tiket-konser-n-flying-di-jakarta-2027-mulai-rp1-4-juta-00-syg99-mhzh13",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "sienna-spiro-2027",
+   "name": "Sienna Spiro",
+   "title": "My House Tour",
+   "date": "2027-01-12",
+   "venue": "Bengkel Space, SCBD",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "Normal",
+     "price": 1000000
+    }
+   ],
+   "source": "https://www.liputan6.com/showbiz/read/8291349/sienna-spiro-gelar-konser-di-jakarta-januari-2027",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "bigbang-2027",
+   "name": "BIGBANG",
+   "title": "World Tour XX : COSMOS",
+   "date": "2027-01-16",
+   "end": "2027-01-17",
+   "time": "19:00",
+   "venue": "Jakarta International Stadium",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "Ultimate VIP",
+     "price": 6500000
+    },
+    {
+     "name": "Diamond VIP",
+     "price": 6000000
+    },
+    {
+     "name": "Gold VIP",
+     "price": 5500000
+    },
+    {
+     "name": "CAT 1",
+     "price": 4750000
+    },
+    {
+     "name": "CAT 2",
+     "price": 3750000
+    },
+    {
+     "name": "CAT 3",
+     "price": 2850000
+    },
+    {
+     "name": "CAT 4",
+     "price": 2550000
+    },
+    {
+     "name": "CAT 5",
+     "price": 2250000
+    },
+    {
+     "name": "CAT 6",
+     "price": 1850000
+    },
+    {
+     "name": "CAT 7",
+     "price": 1550000
+    }
+   ],
+   "source": "https://tirto.id/harga-tiket-konser-bigbang-jakarta-2027-dan-tanggal-penjualan-hBZb",
+   "checked": "2026-12-25",
+   "note": "Tiket 16 Januari dilaporkan habis saat penjualan umum. CAT 6 dan CAT 7 pandangannya terbatas.",
+   "noteEn": "Tickets for 16 January were reported sold out in the general sale. CAT 6 and CAT 7 have a restricted view.",
+   "fee": 16
+  },
+  {
+   "id": "lalala-2027",
+   "name": "LaLaLa Festival",
+   "title": "Olivia Dean, Jungle, St. Vincent",
+   "date": "2027-01-17",
+   "venue": "ICE BSD City",
+   "city": "Tangerang",
+   "tickets": [
+    {
+     "name": "Early Entry",
+     "price": 1350000
+    },
+    {
+     "name": "General Admission",
+     "price": 1500000
+    },
+    {
+     "name": "VIP",
+     "price": 2500000
+    }
+   ],
+   "source": "https://www.liputan6.com/showbiz/read/8309319/harga-tiket-lalala-fest-2027-siap-siap-ketemu-olivia-dean-di-ice-bsd-city",
+   "checked": "2026-12-25",
+   "note": "Harga presale. Harga penjualan umum bisa lebih tinggi.",
+   "noteEn": "Presale prices. The general sale can cost more."
+  },
+  {
+   "id": "ruang-berpesta-garut-2027",
+   "name": "Ruang Berpesta Garut",
+   "date": "2027-01-22",
+   "venue": "GOR Adiwijaya",
+   "city": "Garut",
+   "tickets": [],
+   "source": "https://infokonser.id/",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "westlife-2027",
+   "name": "Westlife",
+   "title": "25: The Anniversary World Tour",
+   "date": "2027-01-23",
+   "venue": "Stadion Utama GBK",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "VIP Package",
+     "price": 2750000,
+     "sold": true
+    },
+    {
+     "name": "CAT 1",
+     "price": 2500000,
+     "sold": true
+    },
+    {
+     "name": "CAT 2",
+     "price": 2250000,
+     "sold": true
+    },
+    {
+     "name": "CAT 3",
+     "price": 1850000,
+     "sold": true
+    },
+    {
+     "name": "CAT 4",
+     "price": 1450000,
+     "sold": true
+    },
+    {
+     "name": "CAT 5",
+     "price": 1250000,
+     "sold": true
+    },
+    {
+     "name": "CAT 6",
+     "price": 850000,
+     "sold": true
+    }
+   ],
+   "source": "https://www.cnnindonesia.com/hiburan/20260508144143-227-1356581/daftar-harga-tiket-konser-westlife-di-gbk-2027-termahal-rp275-juta",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "enhypen-2027",
+   "name": "ENHYPEN",
+   "title": "World Tour 'BLOOD SAGA'",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "venue": "Jakarta International Stadium",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "VIP A & B",
+     "price": 3650000,
+     "sold": true
+    },
+    {
+     "name": "CAT 1",
+     "price": 3450000,
+     "sold": true
+    },
+    {
+     "name": "CAT 2",
+     "price": 3250000
+    },
+    {
+     "name": "CAT 3",
+     "price": 2950000
+    },
+    {
+     "name": "CAT 4",
+     "price": 2750000
+    },
+    {
+     "name": "CAT 5",
+     "price": 2250000
+    },
+    {
+     "name": "CAT 6",
+     "price": 1850000
+    },
+    {
+     "name": "CAT 7",
+     "price": 1450000,
+     "sold": true
+    }
+   ],
+   "source": "https://www.kompas.com/hype/read/2026/07/08/120630566/seat-plan-link-pembelian-hingga-harga-tiket-konser-enhypen-blood-saga-di",
+   "checked": "2026-12-25",
+   "fee": 16
+  },
+  {
+   "id": "akmu-2027",
+   "name": "AKMU",
+   "title": "Asia Tour AKDONGDEUL",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "venue": "The Kasablanka Hall",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "Diamond",
+     "price": 2900000
+    },
+    {
+     "name": "Platinum",
+     "price": 2400000
+    },
+    {
+     "name": "Gold",
+     "price": 1800000
+    },
+    {
+     "name": "Kursi roda",
+     "price": 2400000
+    }
+   ],
+   "source": "https://www.idntimes.com/korea/kpop/harga-tiket-konser-akmu-di-jakarta-2027-mulai-rp1-8-juta-00-syg99-x98zw7",
+   "checked": "2026-12-25",
+   "fee": 15
+  },
+  {
+   "id": "twilite-2027",
+   "name": "Twilite Orchestra: The Beatles & Queen",
+   "date": "2027-01-24",
+   "time": "19:30",
+   "venue": "Tennis Indoor Senayan",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "Premier Sofa",
+     "price": 2999000
+    },
+    {
+     "name": "Front Orchestra",
+     "price": 1699000
+    },
+    {
+     "name": "Royal Tribune",
+     "price": 1499000
+    },
+    {
+     "name": "Rear Orchestra",
+     "price": 999000
+    },
+    {
+     "name": "Grand Tribune",
+     "price": 999000
+    },
+    {
+     "name": "Gold Tribune",
+     "price": 799000
+    },
+    {
+     "name": "Silver Tribune",
+     "price": 549000
+    }
+   ],
+   "source": "https://insiderindonesia.com/detail/1452482/twilite-orchestra-tambah-show-the-beatles-queen-24-januari-2027",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "mandopop-2027",
+   "name": "A Gala Mandopop Evening",
+   "title": "Hai Lai A Mu, Nicholas Teo, Desy Huang",
+   "date": "2027-01-24",
+   "time": "19:00",
+   "venue": "NICE PIK 2",
+   "city": "Tangerang",
+   "tickets": [
+    {
+     "name": "Super VVIP",
+     "price": 4000000,
+     "sold": true
+    },
+    {
+     "name": "Diamond VIP",
+     "price": 2950000,
+     "sold": true
+    },
+    {
+     "name": "Platinum",
+     "price": 2450000,
+     "sold": true
+    },
+    {
+     "name": "Gold",
+     "price": 2100000
+    },
+    {
+     "name": "Silver",
+     "price": 1650000
+    },
+    {
+     "name": "Bronze",
+     "price": 1250000
+    },
+    {
+     "name": "Green",
+     "price": 1050000
+    }
+   ],
+   "source": "https://www.detik.com/pop/music/d-8790000/catat-konser-a-gala-mandopop-evening-hadir-di-jakarta-segini-harga-tiketnya",
+   "checked": "2026-12-25",
+   "fee": 20
+  },
+  {
+   "id": "sable-hills-2027",
+   "name": "Sable Hills",
+   "title": "NoxaFest",
+   "date": "2027-01-26",
+   "venue": "Kuningan City Ballroom",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "VIP",
+     "price": 850000
+    },
+    {
+     "name": "General",
+     "price": 325000
+    }
+   ],
+   "source": "https://www.jpnn.com/news/ini-daftar-harga-tiket-konser-sable-hills-di-jakarta",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "ruang-berpesta-cirebon-2027",
+   "name": "Ruang Berpesta Cirebon",
+   "date": "2027-01-29",
+   "venue": "Grage City Mall",
+   "city": "Cirebon",
+   "tickets": [
+    {
+     "name": "Mulai dari",
+     "price": 115000
+    }
+   ],
+   "source": "https://infokonser.id/",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "nancy-ajram-2027",
+   "name": "Nancy Ajram",
+   "date": "2027-01-30",
+   "time": "20:00",
+   "venue": "Istora Senayan",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "VIP",
+     "price": 5000000
+    },
+    {
+     "name": "Diamond",
+     "price": 3250000
+    },
+    {
+     "name": "Festival",
+     "price": 1500000
+    },
+    {
+     "name": "Platinum",
+     "price": 1250000
+    },
+    {
+     "name": "Gold",
+     "price": 1000000
+    }
+   ],
+   "source": "https://www.medcom.id/hiburan/indis/8KyxXx2k-harga-tiket-konser-nancy-ajram-jakarta-2027-mulai-rp1-juta",
+   "checked": "2026-12-25",
+   "fee": 15
+  },
+  {
+   "id": "exo-kase-2027",
+   "name": "EXO-KASE",
+   "title": "Fancon Tour SILENT CITY",
+   "date": "2027-01-30",
+   "time": "19:00",
+   "venue": "Beach City International Stadium",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "VIP",
+     "price": 3200000
+    },
+    {
+     "name": "CAT 1",
+     "price": 2900000
+    },
+    {
+     "name": "CAT 2",
+     "price": 2300000
+    },
+    {
+     "name": "CAT 3",
+     "price": 2000000
+    },
+    {
+     "name": "CAT 4",
+     "price": 1500000
+    },
+    {
+     "name": "CAT 5",
+     "price": 1200000
+    }
+   ],
+   "source": "https://www.wowkeren.com/berita/tampil/00538455.html",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "titik-balik-2027",
+   "name": "Titik Balik Festival",
+   "title": "Kahitna",
+   "date": "2027-01-30",
+   "venue": "Graha Cakrawala",
+   "city": "Malang",
+   "tickets": [
+    {
+     "name": "VVIP",
+     "price": 450000
+    }
+   ],
+   "source": "https://infokonser.id/artis/kahitna",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "monster-of-noise-2027",
+   "name": "Monster of Noise IIII",
+   "date": "2027-01-31",
+   "venue": "Laswi Heritage",
+   "city": "Bandung",
+   "tickets": [
+    {
+     "name": "Mulai dari",
+     "price": 99000
+    }
+   ],
+   "source": "https://infokonser.id/",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "maroon5-2027",
+   "name": "Maroon 5",
+   "title": "Asia 2027",
+   "date": "2027-02-05",
+   "venue": "Indonesia Arena",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "Early Entry Package",
+     "price": 4900000
+    },
+    {
+     "name": "CAT 1",
+     "price": 3500000
+    },
+    {
+     "name": "Festival",
+     "price": 2750000
+    },
+    {
+     "name": "CAT 2",
+     "price": 2550000
+    },
+    {
+     "name": "CAT 3",
+     "price": 2250000
+    },
+    {
+     "name": "CAT 4",
+     "price": 2050000
+    },
+    {
+     "name": "CAT 5",
+     "price": 1850000
+    },
+    {
+     "name": "CAT 6",
+     "price": 1450000
+    },
+    {
+     "name": "CAT 7",
+     "price": 1250000
+    }
+   ],
+   "source": "https://www.cnnindonesia.com/hiburan/20261210131217-227-1437178/konser-maroon-5-di-jakarta-pindah-dari-jis-ke-indonesia-arena",
+   "checked": "2026-12-25",
+   "note": "Lokasinya pindah dari JIS ke Indonesia Arena.",
+   "noteEn": "The venue moved from JIS to Indonesia Arena.",
+   "fee": 16
+  },
+  {
+   "id": "festive-nganjuk-2027",
+   "name": "Festive.Festival",
+   "date": "2027-03-19",
+   "venue": "GOR Bung Karno",
+   "city": "Nganjuk",
+   "tickets": [
+    {
+     "name": "Mulai dari",
+     "price": 100000
+    }
+   ],
+   "source": "https://infokonser.id/artikel/konser-perunggu-di-indonesia",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "txt-2027",
+   "name": "TXT",
+   "title": "TOMORROW X TOGETHER, STEAL THE WIND",
+   "date": "2027-03-20",
+   "time": "19:00",
+   "venue": "Beach City International Stadium",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "VVIP",
+     "price": 3750000
+    },
+    {
+     "name": "VIP",
+     "price": 3500000
+    },
+    {
+     "name": "CAT 1",
+     "price": 3000000
+    },
+    {
+     "name": "CAT 3",
+     "price": 2800000
+    },
+    {
+     "name": "CAT 2",
+     "price": 2600000
+    },
+    {
+     "name": "CAT 4",
+     "price": 2000000
+    }
+   ],
+   "source": "https://www.idntimes.com/korea/kpop/harga-tiket-konser-txt-steal-the-wind-di-jakarta-2027-dan-jadwal-war-00-dt824-17hjp8",
+   "checked": "2026-12-25",
+   "fee": 15
+  },
+  {
+   "id": "ruang-berpesta-jogja-2027",
+   "name": "Ruang Berpesta",
+   "date": "2027-03-26",
+   "end": "2027-03-27",
+   "venue": "Stadion Maguwoharjo",
+   "city": "Yogyakarta",
+   "tickets": [
+    {
+     "name": "Bundling 2 hari",
+     "price": 210000
+    },
+    {
+     "name": "Festival 1 hari",
+     "price": 125000
+    },
+    {
+     "name": "Early check-in 1 hari",
+     "price": 100000
+    }
+   ],
+   "source": "https://catalystpromoter.com/event/ruang-berpesta-yogyakarta",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "laruku-2027",
+   "name": "L'Arc-en-Ciel",
+   "title": "35th L'Anniversary Tour BEYOND",
+   "date": "2027-03-27",
+   "venue": "Stadion Madya GBK",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "CAT 1",
+     "price": 4250000
+    },
+    {
+     "name": "CAT 2",
+     "price": 3500000
+    },
+    {
+     "name": "CAT 3",
+     "price": 2750000
+    },
+    {
+     "name": "CAT 4",
+     "price": 2500000
+    },
+    {
+     "name": "CAT 5",
+     "price": 1750000
+    }
+   ],
+   "source": "https://katadata.co.id/lifestyle/varia/6b165056955af/daftar-harga-tiket-konser-larc-en-ciel-jakarta-2027-seat-map-dan-cara-beli",
+   "checked": "2026-12-25",
+   "fee": 16
+  },
+  {
+   "id": "toto-2027",
+   "name": "TOTO",
+   "title": "50th Anniversary Tour",
+   "date": "2027-04-02",
+   "venue": "Beach City International Stadium",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "Super VVIP",
+     "price": 4500000
+    },
+    {
+     "name": "Diamond VIP",
+     "price": 2950000
+    },
+    {
+     "name": "Platinum",
+     "price": 2450000
+    },
+    {
+     "name": "Gold",
+     "price": 2100000
+    },
+    {
+     "name": "Silver",
+     "price": 1450000
+    },
+    {
+     "name": "Bronze",
+     "price": 1250000
+    },
+    {
+     "name": "Festival",
+     "price": 950000
+    }
+   ],
+   "source": "https://entertainment.kompas.com/read/2026/11/24/214145266/daftar-lengkap-harga-tiket-konser-toto-di-jakarta",
+   "checked": "2026-12-25",
+   "fee": 20
+  },
+  {
+   "id": "the-script-2027",
+   "name": "The Script",
+   "title": "Man in the Arena Tour, bersama The Calling",
+   "date": "2027-04-03",
+   "time": "19:15",
+   "venue": "Indonesia Arena",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "Diamond VIP",
+     "price": 2950000
+    },
+    {
+     "name": "Platinum",
+     "price": 2100000
+    },
+    {
+     "name": "Golden Festival Priority",
+     "price": 1850000
+    },
+    {
+     "name": "Gold",
+     "price": 1650000
+    },
+    {
+     "name": "Golden Festival",
+     "price": 1300000
+    },
+    {
+     "name": "Silver",
+     "price": 1250000
+    },
+    {
+     "name": "Bronze",
+     "price": 1050000
+    },
+    {
+     "name": "Festival",
+     "price": 950000
+    },
+    {
+     "name": "Red (pandangan terbatas)",
+     "price": 750000
+    }
+   ],
+   "source": "https://sumbar.pikiran-rakyat.com/hiburan/pr-31510404725/the-script-konser-di-jakarta-3-april-2027-tiket-pre-sale-sold-out-tinggal-war-general-tiket-harganya-segini",
+   "checked": "2026-12-25",
+   "fee": 20
+  },
+  {
+   "id": "titik-temu-2027",
+   "name": "Titik Temu Fest",
+   "date": "2027-04-03",
+   "city": "Surabaya",
+   "tickets": [
+    {
+     "name": "Mulai dari",
+     "price": 70000
+    }
+   ],
+   "source": "https://infokonser.id/artikel/konser-perunggu-di-indonesia",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "gayengfest-2027",
+   "name": "GAYENGFEST",
+   "date": "2027-04-04",
+   "city": "Magelang",
+   "tickets": [
+    {
+     "name": "Mulai dari",
+     "price": 100000
+    }
+   ],
+   "source": "https://infokonser.id/",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "m2m-2027",
+   "name": "M2M",
+   "title": "TWO Tour 2027",
+   "date": "2027-04-10",
+   "venue": "Tennis Indoor Senayan",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "CAT 3",
+     "price": 2250000
+    },
+    {
+     "name": "CAT 1",
+     "price": 1850000
+    },
+    {
+     "name": "CAT 4",
+     "price": 1650000
+    },
+    {
+     "name": "CAT 2",
+     "price": 1250000
+    }
+   ],
+   "source": "https://leisure.harianjogja.com/r-1275361/harga-tiket-konser-m2m-jakarta-2027-termurah-rp125-juta",
+   "checked": "2026-12-25",
+   "fee": 20
+  },
+  {
+   "id": "nct-wish-2027",
+   "name": "NCT WISH",
+   "title": "INTO THE WISH : Face Our WISH",
+   "date": "2027-04-10",
+   "venue": "ICE BSD Hall 5",
+   "city": "Tangerang",
+   "tickets": [],
+   "source": "https://www.idntimes.com/korea/kpop/nct-wish-umumkan-tur-into-the-wish-face-our-wish-jakarta-masuk-00-6x7yf-64ht7s",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "tesyafest-2027",
+   "name": "Tesyafest Vol. 4",
+   "title": "For Revenge, Perunggu, The Jeblogs",
+   "date": "2027-04-10",
+   "end": "2027-04-11",
+   "venue": "PRPP Jawa Tengah",
+   "city": "Semarang",
+   "tickets": [],
+   "source": "https://infokonser.id/konser/people-land",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "jomlo-malang-2027",
+   "name": "Jomlo Festival Malang",
+   "date": "2027-04-10",
+   "city": "Malang",
+   "tickets": [
+    {
+     "name": "Mulai dari",
+     "price": 88888
+    }
+   ],
+   "source": "https://infokonser.id/artikel/konser-after-shine-di-indonesia",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "kickflip-2027",
+   "name": "KickFlip",
+   "title": "KICK OFF THE WALL",
+   "date": "2027-04-17",
+   "venue": "GBK Basket Hall",
+   "city": "Jakarta",
+   "tickets": [],
+   "source": "https://www.medcom.id/hiburan/indis/JKR2mxyK-kickflip-gelar-konser-perdana-di-jakarta-catat-tanggalnya",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "euphoria-life-2027",
+   "name": "Euphoria Life Festival",
+   "title": "Perunggu, Naykilla, Guyon Waton",
+   "date": "2027-04-17",
+   "end": "2027-04-18",
+   "city": "Bandung",
+   "tickets": [
+    {
+     "name": "VIP (Loyalty)",
+     "price": 195000
+    },
+    {
+     "name": "Festival (Loyalty)",
+     "price": 95000,
+     "sold": true
+    }
+   ],
+   "source": "https://snaptix.id/events/euphoria-life-festival-2027",
+   "checked": "2026-12-25",
+   "note": "Ini harga awal. Harga berikutnya bisa lebih tinggi.",
+   "noteEn": "These are early prices. Later prices can be higher."
+  },
+  {
+   "id": "we-the-kings-2027",
+   "name": "We The Kings",
+   "date": "2027-04-28",
+   "venue": "Bengkel Hall, SCBD",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "VIP Package",
+     "price": 1850000
+    },
+    {
+     "name": "Priority Entry",
+     "price": 1290000
+    },
+    {
+     "name": "General Admission",
+     "price": 890000
+    }
+   ],
+   "source": "https://www.idntimes.com/hype/entertainment/harga-tiket-konser-we-the-kings-di-jakarta-2027-mulai-rp890-ribu-00-syg99-s88c5d",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "iu-2027",
+   "name": "IU",
+   "title": "World Tour Concert",
+   "date": "2027-05-08",
+   "end": "2027-05-09",
+   "venue": "Jakarta International Stadium",
+   "city": "Jakarta",
+   "tickets": [],
+   "source": "https://www.liputan6.com/showbiz/read/8340551/iu-umumkan-jadwal-world-tour-2027-ini-detail-konsernya-di-jakarta",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "people-land-2027",
+   "name": "People Land",
+   "title": "Dongker, baladagehel",
+   "date": "2027-05-08",
+   "city": "Salatiga",
+   "tickets": [],
+   "source": "https://infokonser.id/konser/people-land",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "tony-ann-jogja-2027",
+   "name": "Tony Ann",
+   "title": "Asia Tour 2027",
+   "date": "2027-05-19",
+   "venue": "Auditorium Driyarkara",
+   "city": "Yogyakarta",
+   "tickets": [
+    {
+     "name": "Mulai dari",
+     "price": 550000
+    }
+   ],
+   "source": "https://megatix.co.id/madaboutcomedy",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "jogjajanan-2027",
+   "name": "Jogjajanan bersama Kahitna",
+   "date": "2027-05-22",
+   "venue": "Universitas Gadjah Mada",
+   "city": "Yogyakarta",
+   "tickets": [
+    {
+     "name": "Mulai dari",
+     "price": 130000
+    }
+   ],
+   "source": "https://infokonser.id/artis/kahitna",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "birds-of-tokyo-bali-2027",
+   "name": "Birds of Tokyo & The Rubens",
+   "title": "Music In Paradise",
+   "date": "2027-05-22",
+   "end": "2027-05-29",
+   "venue": "InterContinental Bali Resort",
+   "city": "Bali",
+   "tickets": [],
+   "source": "https://www.indonesia.travel/us/en/events/event-detail/birds-of-tokyo-the-rubens",
+   "checked": "2026-12-25",
+   "note": "Dijual sebagai paket menginap 7 malam, mulai AUD 3.490.",
+   "noteEn": "Sold as a 7-night stay package from AUD 3,490."
+  },
+  {
+   "id": "java-jazz-2027",
+   "name": "Java Jazz Festival",
+   "date": "2027-05-28",
+   "end": "2027-05-30",
+   "venue": "NICE PIK 2",
+   "city": "Tangerang",
+   "tickets": [
+    {
+     "name": "3-Day Pass",
+     "price": 1800000
+    },
+    {
+     "name": "Daily Pass",
+     "price": 750000
+    }
+   ],
+   "source": "https://www.idntimes.com/hype/entertainment/harga-tiket-java-jazz-festival-2027-berapa-special-show-tori-kelly-00-syg99-ylqlyp",
+   "checked": "2026-12-25",
+   "fee": 0
+  },
+  {
+   "id": "tori-kelly-2027",
+   "name": "Tori Kelly",
+   "title": "Special Show Java Jazz Festival",
+   "date": "2027-05-29",
+   "venue": "NICE PIK 2",
+   "city": "Tangerang",
+   "tickets": [
+    {
+     "name": "CAT 2 VIP + Daily Pass",
+     "price": 1500000
+    },
+    {
+     "name": "CAT 1 + Daily Pass",
+     "price": 1300000
+    }
+   ],
+   "source": "https://www.idntimes.com/hype/entertainment/harga-tiket-java-jazz-festival-2027-berapa-special-show-tori-kelly-00-syg99-ylqlyp",
+   "checked": "2026-12-25",
+   "note": "Harga di sini sudah digabung dengan Daily Pass Rp750.000, karena tiket special show tidak bisa dipakai sendiri.",
+   "noteEn": "Prices here already include the Rp750.000 Daily Pass, because the special show ticket is not valid on its own."
+  },
+  {
+   "id": "tony-ann-bandung-2027",
+   "name": "Tony Ann",
+   "title": "Asia Tour 2027",
+   "date": "2027-06-03",
+   "venue": "Cornerstone Auditorium",
+   "city": "Bandung",
+   "tickets": [],
+   "source": "https://developer.songkick.com/artists/10289287-tony-ann",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "tony-ann-jakarta-2027",
+   "name": "Tony Ann",
+   "title": "Asia Tour 2027",
+   "date": "2027-06-05",
+   "time": "19:00",
+   "venue": "The Kasablanka Hall",
+   "city": "Jakarta",
+   "tickets": [
+    {
+     "name": "Mulai dari",
+     "price": 650000
+    }
+   ],
+   "source": "https://megatix.co.id/madaboutcomedy",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "jomlo-bekasi-2027",
+   "name": "Jomlo Festival Bekasi",
+   "date": "2027-06-12",
+   "city": "Bekasi",
+   "tickets": [
+    {
+     "name": "Mulai dari",
+     "price": 88888
+    }
+   ],
+   "source": "https://infokonser.id/artikel/konser-after-shine-di-indonesia",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "prambanan-jazz-2027",
+   "name": "Prambanan Jazz Festival",
+   "date": "2027-07-02",
+   "end": "2027-07-04",
+   "venue": "Candi Prambanan",
+   "city": "Yogyakarta",
+   "tickets": [
+    {
+     "name": "Festival 1 hari (Presale 1)",
+     "price": 402500
+    }
+   ],
+   "source": "https://www.traveloka.com/id-id/activities/indonesia/product/prambanan-jazz-festival-2027-4970826189432",
+   "checked": "2026-12-25",
+   "fee": 0
+  },
+  {
+   "id": "bigu-2027",
+   "name": "BIGU Festival",
+   "title": "Melly Goeslaw, Rizky Febian, Idgitaf",
+   "date": "2027-07-10",
+   "venue": "Ecopark Ancol",
+   "city": "Jakarta",
+   "tickets": [],
+   "source": "https://infokonser.id/artis/rizky-febian",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "jomlo-bali-2027",
+   "name": "Jomlo Festival Bali",
+   "date": "2027-07-10",
+   "time": "15:00",
+   "city": "Bali",
+   "tickets": [
+    {
+     "name": "VIP Early Bird",
+     "price": 181818
+    },
+    {
+     "name": "Festival Early Bird",
+     "price": 88888,
+     "sold": true
+    }
+   ],
+   "source": "https://artatix.co.id/event/jomlo_festival_2027_chapter_bali",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "jomlo-purwokerto-2027",
+   "name": "Jomlo Festival Purwokerto",
+   "date": "2027-08-14",
+   "time": "15:00",
+   "city": "Purwokerto",
+   "tickets": [
+    {
+     "name": "Mulai dari",
+     "price": 88888
+    }
+   ],
+   "source": "https://artatix.co.id/event/jomlo_festival_2027_chapter_purwokerto",
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "jomlo-jogja-2027",
+   "name": "Jomlo Festival Jogja",
+   "date": "2027-11-13",
+   "city": "Yogyakarta",
+   "tickets": [],
+   "source": "https://www.tiktok.com/@jomlofest",
+   "checked": "2026-12-25"
+  }
+ ]
+}
